@@ -1,0 +1,98 @@
+{
+  "version": "2.0",
+  "pipeline_stage": "validated",
+  "authors": {
+    "Kaewkamnerdpong, Boonserm": {
+      "orcid": "0000-0001-9204-2504",
+      "affiliations": [
+        {
+          "name": "King Mongkut's University of Technology Thonburi",
+          "identifier": "https://ror.org/0057ax056",
+          "scheme": "ROR"
+        }
+      ]
+    },
+    "Angsuwatanakul, Thanate": {
+      "orcid": "0000-0001-6155-6529",
+      "affiliations": [
+        {
+          "name": "Rangsit University",
+          "identifier": "https://ror.org/01cqcrc47",
+          "scheme": "ROR"
+        }
+      ]
+    },
+    "Iramina, Keiji": {},
+    "Chaiyanan, Chayapol": {
+      "orcid": "0000-0001-6170-3955",
+      "affiliations": [
+        {
+          "name": "King Mongkut's University of Technology Thonburi",
+          "identifier": "https://ror.org/0057ax056",
+          "scheme": "ROR"
+        }
+      ]
+    }
+  },
+  "related_identifiers": [
+    {
+      "identifier": "10.17632/tsfs9fhn5y",
+      "identifier_type": "DOI",
+      "relation_type": "IsDerivedFrom"
+    },
+    {
+      "identifier": "10.3390/data10080131",
+      "identifier_type": "DOI",
+      "relation_type": "IsDescribedBy"
+    },
+    {
+      "identifier": "https://github.com/nemarDatasets/nm000835",
+      "identifier_type": "URL",
+      "relation_type": "IsDescribedBy"
+    },
+    {
+      "identifier": "https://nemar.org/dataset/nm000835",
+      "identifier_type": "URL",
+      "relation_type": "IsDescribedBy"
+    }
+  ],
+  "title": "Simultaneous EEG-fNIRS Data on Learning Capability via Implicit Learning Induced by Cognitive Tasks",
+  "license": "CC-BY-4.0",
+  "dataset_type": "raw",
+  "resource_type_general": "Dataset",
+  "modalities": [
+    "nirs"
+  ],
+  "resource_type_specific": "fNIRS Dataset",
+  "sizes": [
+    "452 MB (40 files)"
+  ],
+  "formats": [
+    ".json",
+    ".snirf",
+    ".tsv"
+  ],
+  "description": "Simultaneous EEG and functional near-infrared spectroscopy (fNIRS) recordings from 30 participants aged 21-29 years performing cognitive tasks designed to induce implicit learning. The dataset supports study of the relationship between implicit learning events and neurological signal characteristics. This copy contains the fNIRS hemoglobin (HbO/HbR) data converted to BIDS-NIRS (SNIRF) with question/answer event markers; the EEG (EDF) files remain in the source repository.",
+  "methods_description": "fNIRS was recorded with a Hitachi ETG system (wavelengths 695 and 830 nm) simultaneously with EEG, while participants answered questions in a cognitive task. Hemoglobin concentration exports (with the device's 0.1 s moving average) were converted to SNIRF 1.1. Event markers code question presentation and answer.",
+  "keywords": [
+    {
+      "term": "fNIRS"
+    },
+    {
+      "term": "EEG"
+    },
+    {
+      "term": "implicit learning"
+    },
+    {
+      "term": "cognitive tasks"
+    },
+    {
+      "term": "hemoglobin"
+    },
+    {
+      "term": "multimodal neuroimaging"
+    }
+  ],
+  "source_hash": "55c87f237e6d642f155a271b29ba5f82a7080f6c0ef1fbcdab5314a6d9b5d7b7"
+}
