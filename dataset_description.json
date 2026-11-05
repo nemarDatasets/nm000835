@@ -1,5 +1,5 @@
 {
-  "Name": "Simultaneous EEG-fNIRS Data on Learning Capability via Implicit Learning Induced by Cognitive Tasks",
+  "Name": "Simultaneous EEG-fNIRS during implicit learning tasks (Chaiyanan et al. 2025)",
   "BIDSVersion": "1.10.0",
   "DatasetType": "raw",
   "License": "CC-BY-4.0",

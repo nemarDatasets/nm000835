@@ -1,0 +1,92 @@
+{
+ "id": "mendeley_tsfs9fhn5y",
+ "qc_version": "qc-1",
+ "tree": "/voyager/ceph/groups/sdp190/bpinto/fnirs-bids-20261104/work/mendeley_tsfs9fhn5y/bids",
+ "n_recordings": 39,
+ "n_read": 39,
+ "read_errors": [],
+ "by_type": {
+  "hbo": {
+   "recordings": 39,
+   "verdict": "NOT_STATED",
+   "verdict_counts": {
+    "NOT_STATED": 39
+   },
+   "reasons": {
+    "unit as released, not stated": 39
+   },
+   "units_channels_tsv": {
+    "n/a": 1872
+   },
+   "units_snirf": {
+    "none": 1872
+   },
+   "median_channel_sd_p50": 0.363816,
+   "median_channel_sd_range": [
+    0.0820582,
+    12.0021
+   ],
+   "median_level_p50": 0.128161,
+   "magnitude_suggests": {
+    "uM": 39
+   },
+   "flag_examples": []
+  },
+  "hbr": {
+   "recordings": 39,
+   "verdict": "NOT_STATED",
+   "verdict_counts": {
+    "NOT_STATED": 39
+   },
+   "reasons": {
+    "unit as released, not stated": 39
+   },
+   "units_channels_tsv": {
+    "n/a": 1872
+   },
+   "units_snirf": {
+    "none": 1872
+   },
+   "median_channel_sd_p50": 0.21321,
+   "median_channel_sd_range": [
+    0.0575941,
+    5.05677
+   ],
+   "median_level_p50": -0.0534647,
+   "magnitude_suggests": {
+    "uM": 39
+   },
+   "flag_examples": []
+  }
+ },
+ "sampling": {
+  "sfreq_sidecar": {
+   "10.0": 39
+  },
+  "n_mismatch_gt1pct": 0,
+  "max_rel_err": 0.0,
+  "time_unit": {
+   "s": 39
+  },
+  "n_time_not_increasing": 0,
+  "n_time_gaps": 0,
+  "n_duration_mismatch": 0,
+  "examples": []
+ },
+ "events": {
+  "recordings_with_events_tsv": 39,
+  "events_total": 36724,
+  "n_nonnumeric_onset": 0,
+  "n_before_start": 0,
+  "n_after_end": 0,
+  "n_end_after_recording": 0,
+  "recordings_units_suspect": {},
+  "examples_outside": []
+ },
+ "problems": [
+  "hbo: unit as released, not stated (magnitudes suggest uM)",
+  "hbr: unit as released, not stated (magnitudes suggest uM)"
+ ],
+ "verdict": "NOT_STATED",
+ "seconds": 6.5
+}

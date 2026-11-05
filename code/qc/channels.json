@@ -1,0 +1,104 @@
+{
+ "id": "mendeley_tsfs9fhn5y",
+ "qc_version": "qc-1",
+ "n_recordings": 39,
+ "n_read": 39,
+ "channels_per_recording": {
+  "96": 39
+ },
+ "n_subjects": 30,
+ "recordings_per_subject": {
+  "1": 21,
+  "2": 9
+ },
+ "channels_per_subject_max": {
+  "96": 30
+ },
+ "sources_used": {
+  "48": 39
+ },
+ "detectors_used": {
+  "48": 39
+ },
+ "sd_pairs": {
+  "48": 39
+ },
+ "wavelengths": {
+  "695,830": 39
+ },
+ "channel_types_total": {
+  "hbo": 1872,
+  "hbr": 1872
+ },
+ "channel_type_sets": {
+  "hbo:48,hbr:48": 39
+ },
+ "short_pairs": {
+  "0": 39
+ },
+ "short_how": {
+  "3D distance < 15 mm": 39
+ },
+ "layout_signatures": 1,
+ "layout_main_share": 1.0,
+ "outlier_recordings": [
+  {
+   "file": "sub-13/nirs/sub-13_task-implicitlearning_run-1_nirs.snirf",
+   "subject": "13",
+   "why": [
+    "low cardiac power (z=-4.2)"
+   ]
+  },
+  {
+   "file": "sub-13/nirs/sub-13_task-implicitlearning_run-2_nirs.snirf",
+   "subject": "13",
+   "why": [
+    "low cardiac power (z=-5.63)"
+   ]
+  },
+  {
+   "file": "sub-17/nirs/sub-17_task-implicitlearning_nirs.snirf",
+   "subject": "17",
+   "why": [
+    "low cardiac power (z=-5.4)",
+    "signal SD outlier (z=7.7)"
+   ]
+  },
+  {
+   "file": "sub-20/nirs/sub-20_task-implicitlearning_nirs.snirf",
+   "subject": "20",
+   "why": [
+    "signal SD outlier (z=5.24)"
+   ]
+  }
+ ],
+ "n_outlier_recordings": 4,
+ "outlier_subjects": [
+  {
+   "subject": "13",
+   "z_sci": null,
+   "z_cardiac": -4.93
+  },
+  {
+   "subject": "17",
+   "z_sci": null,
+   "z_cardiac": -5.41
+  }
+ ],
+ "channel_stats_overall": {
+  "n_channels_total": 3744,
+  "pct_channels_flat_gt50": 0.214,
+  "pct_channels_nan_gt50": 0.0,
+  "pct_channels_saturated_gt5": 0.187,
+  "sci_median_of_recordings": null,
+  "cardiac_frac_median_of_recordings": 0.229006,
+  "note": "cardiac_frac = Welch power 0.8-1.8 Hz / power 0.01-min(fs/2,5) Hz per channel (None when fs <= 3.6 Hz); SCI = correlation of the two wavelengths band-passed 0.7-1.5 Hz per source-detector pair (raw/OD only)."
+ },
+ "layout_flags": [],
+ "layout_verdict": "CONSISTENT",
+ "plots": [
+  "channels_distribution.png",
+  "channels_quality.png",
+  "channels_sd_heatmap.png"
+ ]
+}

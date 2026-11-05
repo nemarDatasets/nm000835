@@ -1,0 +1,25 @@
+{
+ "reader": "hitachi_csv",
+ "allow_failures": true,
+ "subject_regex": "(?:^|/)S0*(\\d+)_",
+ "run_regex": "_Part(\\d+)_",
+ "subjects_expected": 30,
+ "subjects_evidence": "30 distinct S00NN codes in the HBA csv file names (9 split into _Part1/_Part2); repository text: thirty healthy adults",
+ "task": "implicitlearning",
+ "events_note": "Source read-me: Mark 1 = a question was asked; Mark 2 = the answer to the preceding question was given; consecutive 1s mean an unanswered question.",
+ "known_gaps": [
+  "Source read-me: channels marked (-) in 'fNIRS to EEG Electrode channels reference.csv' have reversed polarity for all their data (CH4, CH8, CH10, CH11, CH12, CH16, CH21 of probe 1 and of probe 2). Values were copied unchanged; flip the sign of these channels before analysis.",
+  "The exported Hb data carry the device's 0.1 s moving average (source header).",
+  "The source maps fNIRS channels to nearby 10-20 EEG sites (2D, no coordinates); see 'fNIRS to EEG Electrode channels reference.csv' in the source release.",
+  "Simultaneous EEG (EDF) and event text files are not converted."
+ ],
+ "wavelengths": [
+  695,
+  830
+ ],
+ "wavelengths_evidence": "source_file: Wave[nm],695,830 (release: *_HBA_Probe*_{Oxy,Deoxy,Total}.csv line 21; the one csv without it is \"fNIRS to EEG Electrode channels reference.csv\" (not a recording))",
+ "exclude_hbt": true,
+ "known_issues": [
+  "The release does not state the unit of the HbO/HbR values: channels.tsv gives units n/a and the values are stored as released (their magnitudes alone do not identify the unit)"
+ ]
+}
