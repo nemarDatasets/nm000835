@@ -1,3 +1,6 @@
+1.0.2
+  - Acquisition facts that the first conversion lacked are now filled from written sources, with provenance (README 'Data provenance' table, FactsProvenance in *_nirs.json, code/facts.json; device-specification, software-convention and data-derived values are flagged): wavelengths 695/830 (stated); hb unit mM*mm (software-convention); sampling frequency 10 (stated); device Hitachi ETG-7100 (paper); channel kinds HbO/HbR/HbT in separate files per probe  (stated).
+  - The files now load in MNE-Python; Known issues sentences that are no longer true were removed. Signal values unchanged.
 1.0.1
   - sourcedata/ added: the original release files exactly as downloaded (357 files, 10,053,721,402 bytes; 0 left out by the privacy screen), with sha256/md5 manifest, repository checksum checks, licence and retrieval notes (sourcedata/README).
   - code/ added: converter snapshot ca02b73ce3, dataset config, census inputs, run.sh, gate/QC scripts, review and gate reports.

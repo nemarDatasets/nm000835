@@ -1,4 +1,4 @@
-# Simultaneous EEG-fNIRS during implicit learning tasks (Chaiyanan et al. 2025)
+# Simultaneous EEG-fNIRS Data on Learning Capability via Implicit Learning Induced by Cognitive Tasks
 
 Private NEMAR copy of a public fNIRS data release, converted to BIDS-NIRS (BIDS 1.10, SNIRF). It is not for publication by this deposit; please obtain and cite the original release.
 
@@ -23,7 +23,7 @@ The dataset procured by this research was used to systematically identify the re
 - Other files in the release, not converted (file type: count, from the census inventory): {'edf': 78, 'csv': 1, 'png': 1, 'xlsx': 1, 'ced': 1}. They stay available from the source repository.
 - Tasks (BIDS task labels): implicitlearning.
 - Signal type (census): Hb concentration (table names/headers).
-- BIDS channel types in the converted files (channel count over all runs): {'NIRSCWHBO': 1872, 'NIRSCWHBR': 1872}. channels.tsv units are n/a unless the SNIRF file states a dataUnit.
+- BIDS channel types in the converted files (channel count over all runs): {'NIRSCWHBO': 1872, 'NIRSCWHBR': 1872}. channels.tsv units are n/a unless the SNIRF file states a dataUnit or the Data provenance section below gives the unit.
 
 ## Participants
 
@@ -37,11 +37,22 @@ The dataset procured by this research was used to systematically identify the re
 - No signal was filtered, resampled, cropped or rescaled. The conversion was checked by re-reading every output SNIRF and comparing samples, time vector and channel list with the source file (all equal; for channels left out by the dataset config, see the notes, the comparison is with the source without them), and by counting events independently in the source.
 - 39 of 39 converted files open with mne.io.read_raw_snirf (MNE-Python).
 - Original files are not included under sourcedata/ in this copy (they keep acquisition dates and source folder names that this copy removes); they remain available from the source repository.
-- Notes from the readers: HbT channels that equal HbO+HbR of the same source-detector pair (relative difference <= 1e-4) are not converted, because mne.io.read_raw_snirf reads processed SNIRF only as optical density or HbO/HbR (dataset config exclude_hbt); Hitachi ETG HBA csv exports (probes [1, 2]; Hb kinds per probe merged into one run); source/detector indices are channel numbers with probe offsets; Mark column -> events; the clock-time column is not converted (time = sample index x Sampling Period); probe wavelengths [695.0, 830.0] nm (hemoglobin-only source file) from source_file: Wave[nm],695,830 (release: *_HBA_Probe*_{Oxy,Deoxy,Total}.csv line 21; the one csv without it is "fNIRS to EEG Electrode channels reference.csv" (not a recording)).
+- Notes from the readers: HbT channels that equal HbO+HbR of the same source-detector pair (relative difference <= 1e-4) are not converted, because mne.io.read_raw_snirf reads processed SNIRF only as optical density or HbO/HbR (dataset config exclude_hbt); Hitachi ETG HBA csv exports (probes [1, 2]; Hb kinds per probe merged into one run); source/detector indices are channel numbers with probe offsets; Mark column -> events; the clock-time column is not converted (time = sample index x Sampling Period); hemoglobin values are in mM.mm (concentration x path length) as released (from the documented export convention of the software, not the dataset (https://github.com/hkwgc/open-potato (commit 06f4c58b9df9b30f58093c920136c62c880b572d) op/viewer/plot_view1.m:37; op/BlockFilter/FilterDef_MotionCheck.m:6 ; Sut)); SNIRF dataUnit left out because SNIRF/MNE have no such unit; channels.tsv units states it; probe wavelengths [695.0, 830.0] nm (hemoglobin-only source file) from stated by the data release (a release file (.csv) line 21).
 
-## Known issues
+## Data provenance
 
-- The release does not state the unit of the HbO/HbR values: channels.tsv gives units n/a and the values are stored as released (their magnitudes alone do not identify the unit).
+Acquisition facts that the recording files do not state, with where each value comes from. Confidence: stated (the release), paper (associated paper), device-spec (manufacturer specification of the named model), software-convention (documented export convention of the software that wrote the files), derived-from-data (a test on the data).
+
+| Fact | Value | Source | Quote | Confidence |
+|---|---|---|---|---|
+| Wavelengths (nm) | 695, 830 | a release file (.csv) line 21 | Wave[nm],695,830 | stated |
+| Hemoglobin unit | mM*mm | https://github.com/hkwgc/open-potato (commit 06f4c58b9df9b30f58093c920136c62c880b572d) op/viewer/plot_view1.m:37; op/BlockFilter/FilterDef_MotionCheck.m:6 ; ... | plttyp{2}='dCHb [mM mm]'; / "...they set a flag when a difference of amplitude between two consecutive samples was higher than 0.1 mmol mm." // the detected optical density data were converted into the product of hemoglobin concentration change and optical path length, which we define as ΔCO2H | software-convention |
+| Sampling frequency (Hz) | 10 | a release file (.csv) line 25 | Sampling Period[s],0.1 | stated |
+| Device | Hitachi ETG-7100 | https://doi.org/10.3390/data10080131 (MDPI Data 2025) | hemodynamic activity was measured using a Hitachi ETG-7100 optical topography system with a sampling frequency of 10 Hz. | paper |
+| Channel kinds | HbO/HbR/HbT in separate files per probe (Oxy, Deoxy, Total), 24 CH each (Mode... | a release file (.csv) lines 20,41 | Mode,4x4 / Probe2(Oxy),CH1,...,CH24,Mark,Time,BodyMovement,RemovalMark,PreScan | stated |
+
+- Flag: Hemoglobin unit not stated by the release or its paper; the value comes from the device specification, a software convention or a test on the data (see Confidence), not from the dataset.
+- Hemoglobin values are in mM.mm (concentration change x optical path length), as released. SNIRF has no dataUnit for this, so the SNIRF files carry none and mne.io.read_raw_snirf reads the values unscaled; channels.tsv states mM.mm. To get a concentration change, divide by the path length (source-detector distance x DPF): Hitachi ETG Hb exports carry no unit line; the vendor convention (Hitachi POTATo platform + Hitachi-author papers) is mM*mm (concentration change x unknown optical path length). Magnitude is consistent (median |x| ~0.05-0.3) but cannot by itself separate mM*mm from uM. Not convertible to M without a path length. Paper doi:10.3390/data10080131 (read via Exa contents) names the device but no unit..
 
 ## Optode positions
 
