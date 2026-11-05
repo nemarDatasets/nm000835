@@ -2,8 +2,8 @@
   "version": "2.0",
   "pipeline_stage": "validated",
   "title": "Simultaneous EEG-fNIRS during implicit learning tasks (Chaiyanan et al. 2025)",
-  "description": "Simultaneous EEG and functional near-infrared spectroscopy (fNIRS) recordings from 30 participants aged 21-29 performing cognitive question-and-answer tasks designed to induce implicit learning. The dataset supports study of the relationship between implicit learning events and the characteristics of neural signals. This copy provides the hemoglobin (HbO/HbR) fNIRS data converted to BIDS-NIRS with SNIRF files and event markers.",
-  "methods_description": "fNIRS was recorded with a Hitachi ETG system (probe wavelengths 695 and 830 nm) simultaneously with EEG during an implicit learning task. Event marks denote the question asked and the answer given. The exported hemoglobin data carry the device's 0.1 s moving average. The Hitachi csv exports were converted to SNIRF 1.1 without filtering or resampling.",
+  "description": "Simultaneous EEG and functional near-infrared spectroscopy (fNIRS) recordings collected from 30 participants aged 21-29 while they performed cognitive tasks designed to induce implicit learning. The dataset supports investigation of the relationship between implicit learning events and the characteristics of neural and hemodynamic signals. This copy contains the fNIRS recordings, converted to BIDS-NIRS (SNIRF) as HbO/HbR concentration-change time series with question/answer event markers.",
+  "methods_description": "Hemodynamic activity was recorded with a Hitachi ETG-7100 optical topography system at 10 Hz using two 24-channel probes (wavelengths 695 and 830 nm), simultaneously with EEG. Participants performed a question-and-answer cognitive task, with event marks for question onset and answer. Hemoglobin values are in mM·mm and were converted to SNIRF without filtering or resampling.",
   "license": "CC-BY-4.0",
   "dataset_type": "raw",
   "authors": {
@@ -50,20 +50,18 @@
       "term": "implicit learning"
     },
     {
-      "term": "cognitive tasks"
-    },
-    {
-      "term": "hemoglobin"
-    },
-    {
       "term": "Learning",
       "subject_scheme": "MeSH",
       "value_uri": "http://id.nlm.nih.gov/mesh/D007858"
     },
     {
-      "term": "Spectroscopy, Near-Infrared",
-      "subject_scheme": "MeSH",
-      "value_uri": "http://id.nlm.nih.gov/mesh/D019265"
+      "term": "cognitive tasks"
+    },
+    {
+      "term": "hemoglobin concentration"
+    },
+    {
+      "term": "multimodal neuroimaging"
     }
   ],
   "related_identifiers": [
@@ -110,5 +108,5 @@
     ".txt",
     ".xlsx"
   ],
-  "source_hash": "657621f39bf5db9a1df0799cc1d847769253bda3921d7ce2a7469cb4f4c5c0e8"
+  "source_hash": "efb0145b4050661918126f334a7e3e40b11592ef3d6bd4e9fa1707635babe6c4"
 }
