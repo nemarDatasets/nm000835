@@ -387,6 +387,12 @@ def _mne_reason(err):
     return 'MNE error: ' + (err or 'unknown').split('\n')[0][:160].rstrip('.')
 
 
+def facts_readme_lines(cfg):
+    """README '## Data provenance' table from the config facts block (lane facts)."""
+    from . import facts as _f
+    return _f.readme_lines(cfg)
+
+
 def known_issues_lines(cfg, report=None):
     """README section '## Known issues': config key known_issues (list of sentences, or one string) states what is
     missing in the release (e.g. Hb unit not stated) or what limits its use; each sentence must be backed by the
@@ -522,7 +528,7 @@ def readme(row, plan, report, fmt, tasks, cfg, part, meas=None, src_dd=None):
     if types:
         if not nsc:
             L.append(f"- BIDS channel types in the converted files (channel count over all runs): {types}. "
-                     'channels.tsv units are n/a unless the SNIRF file states a dataUnit.')
+                     'channels.tsv units are n/a unless the SNIRF file states a dataUnit' + (' or the Data provenance section below gives the unit.' if (cfg.get('facts') or {}).get('hb_unit') else '.'))
     L.append('')
     L.append('## Participants\n')
     cols = [c for c in part['header'] if c != 'participant_id']
@@ -651,6 +657,7 @@ def readme(row, plan, report, fmt, tasks, cfg, part, meas=None, src_dd=None):
     if notes:
         L.append('- Notes from the readers: ' + '; '.join(notes) + '.')
     L.append('')
+    L += facts_readme_lines(cfg)
     L += known_issues_lines(cfg, report)
     L.append('## Optode positions\n')
     dims = {r.get('pos_dim') for r in report['recordings'] if r.get('ok')}

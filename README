@@ -71,10 +71,10 @@ Acquisition facts that the recording files do not state, with where each value c
 - The source maps fNIRS channels to nearby 10-20 EEG sites (2D, no coordinates); see 'fNIRS to EEG Electrode channels reference.csv' in the source release..
 - Simultaneous EEG (EDF) and event text files are not converted..
 
-## Source data, code and quality checks (version 1.0.1)
+## Source data, code and quality checks (version 1.0.3)
 
 - sourcedata/mendeley_tsfs9fhn5y/: the original release files exactly as downloaded (see sourcedata/README for origin, retrieval date, checksums, licence and the files left out by the privacy screen).
 - code/: the conversion code and inputs used for this copy, run.sh to reproduce it from sourcedata/, review and gate reports.
 - code/processing/: one-command fNIRS processing (`python code/processing/fnirs_pipeline.py --config code/processing/config.py`), see code/processing/README.
-- code/qc/: unit check NOT_STATED (hbo: unit as released, not stated (magnitudes suggest uM); hbr: unit as released, not stated (magnitudes suggest uM)); channel layout CONSISTENT, 4 outlier recordings.
+- code/qc/: unit check FLAG (hbo: declared unit implies median SD 458 uM (outside 0.005-50.0 uM); magnitudes fit uM (scaling factor ~1e+3); declared unit implies median SD 693 uM (outside 0.005-50.0 uM); magnitudes fit uM (scaling factor ~1e+3); hbr: declared unit implies median SD 196 uM (outside 0.005-50.0 uM); magnitudes fit); channel layout CONSISTENT, 4 outlier recordings.
 - Paper (not included as PDF: licence/availability): https://doi.org/10.3390/data10080131

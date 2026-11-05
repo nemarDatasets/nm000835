@@ -2,9 +2,9 @@
 
 ## Units (units.json)
 
-- Verdict: NOT_STATED (39 of 39 recordings read).
-- hbo: NOT_STATED in 39 recordings; declared units channels.tsv {"n/a": 1872}, SNIRF {"none": 1872}; median channel SD 0.363816; magnitudes suggest {"uM": 39}; unit as released, not stated
-- hbr: NOT_STATED in 39 recordings; declared units channels.tsv {"n/a": 1872}, SNIRF {"none": 1872}; median channel SD 0.21321; magnitudes suggest {"uM": 39}; unit as released, not stated
+- Verdict: FLAG (39 of 39 recordings read).
+- hbo: FLAG in 39 recordings; declared units channels.tsv {"mM.mm": 1872}, SNIRF {"none": 1872}; median channel SD 0.363816; magnitudes suggest {"uM": 39}; declared unit implies median SD 458 uM (outside 0.005-50.0 uM); magnitudes fit uM (scaling factor ~1e+3); declared unit implies median SD 693 uM (outside 0.005-50.0 uM); magnitudes fit uM (scaling factor ~1e+3)
+- hbr: FLAG in 39 recordings; declared units channels.tsv {"mM.mm": 1872}, SNIRF {"none": 1872}; median channel SD 0.21321; magnitudes suggest {"uM": 39}; declared unit implies median SD 196 uM (outside 0.005-50.0 uM); magnitudes fit uM (scaling factor ~1e+3); declared unit implies median SD 810 uM (outside 0.005-50.0 uM); magnitudes fit uM (scaling factor ~1e+3)
 - Sampling: sidecar SamplingFrequency {"10.0": 39}; 0 recordings differ >1% from the SNIRF time vector; time unit {"s": 39}.
 - Events: 36724 events in 39 events.tsv; 0 after the end, 0 before the start; onset units suspect: {}.
 - Declared units are kept as released: a unit is only corrected when the source states it; otherwise "unit as released, not stated".

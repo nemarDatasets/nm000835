@@ -32,13 +32,13 @@
  },
  "warnings": [],
  "privacy": {
-  "n_files": 222,
+  "n_files": 223,
   "findings": 0,
   "kinds": {},
   "tokens_checked": 0
  },
- "files": 222,
- "bytes": 474993809,
+ "files": 223,
+ "bytes": 475100599,
  "subjects": 30,
  "hours": 16.518,
  "verdict": "GATE_OK",

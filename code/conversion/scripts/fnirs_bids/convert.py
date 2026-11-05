@@ -27,6 +27,7 @@ import numpy as np
 from . import bids_writer as bw
 from .model import PROCESSED
 from . import dataset_text
+from . import facts as facts_mod
 from .readers import read_homer_nirs, read_nirx
 from .readers_table import read_table, source_row_count
 from .readers_extra import read_arrays, read_group, read_mne_fif
@@ -865,6 +866,7 @@ def prepare(src, cfg, vpath):
         src = exclude_hbt(src, cfg.get('exclude_hbt_evidence', ''))
     if cfg.get('hbt_separate_block'):
         src = hbt_separate_block(src, cfg.get('hbt_separate_block_evidence', ''))
+    src = facts_mod.apply_recording(src, cfg)   # facts.hb_unit (lane facts): SNIRF dataUnit or path-length note
     return fix_length_unit(src, cfg)
 
 
@@ -994,6 +996,8 @@ def main(argv=None):
     plan = load_plan(a.id)
     row = load_row(plan['cid'])
     cfg = json.load(open(a.config)) if a.config and os.path.exists(a.config) else {}
+    facts_mod.merge_file(cfg, a.id)
+    facts_mod.apply_config(cfg)   # facts block (lane facts): wavelengths with provenance; validates every fact
     if not cfg.get('wavelengths'):
         # device wavelengths stated by the source metadata or the paper (census fields): hemoglobin-only exports
         # carry none, and MNE's SNIRF reader refuses files without probe wavelengths
@@ -1168,6 +1172,7 @@ def main(argv=None):
         os.makedirs(ddir, exist_ok=True)
         out_snirf = os.path.join(ddir, stem + '_nirs.snirf')
         rr = {'bids': os.path.relpath(out_snirf, a.out), 'format': fmt}
+        lp = None
         # file extensions of the converted source files (README inventory: converted table/mat/fif sources are not
         # "other files"); no source path is kept
         rr['src_exts'] = [os.path.splitext(inner_path(f_))[1].lower().lstrip('.') for f_ in (r.get('files') or [r['path']])]
@@ -1219,6 +1224,8 @@ def main(argv=None):
                     if cfg.get('exclude_hbt') or cfg.get('hbt_separate_block'):
                         raise ValueError('exclude_hbt / hbt_separate_block are not implemented for SNIRF sources '
                                          '(sanitized copy)')
+                    if (cfg.get('facts') or {}).get('hb_unit'):
+                        raise ValueError('facts.hb_unit is not implemented for SNIRF sources (sanitized copy)')
                     rr['edits'] = sanitized_copy(lp, out_snirf, p['sub'], cfg.get('length_unit'),
                                                  force_unit=cfg.get('length_unit_override'),
                                                  data_type_override=cfg.get('data_type_override'))
@@ -1279,7 +1286,8 @@ def main(argv=None):
             for s_out, s_src in zip(out.stims, src.stims):
                 s_out.duration_known = s_src.duration_known
             cmp_ = compare(src, out)
-            if fmt == 'table' and cfg.get('reader', 'table') == 'table':
+            # single-file table sources only (file groups / NIRx have no single source path: lp is unset there)
+            if fmt == 'table' and cfg.get('reader', 'table') == 'table' and not r.get('files'):
                 check_source_rows(cmp_, lp, cfg['table'], out.n_times)
             rr.update(cmp_)
             rr.update(mne_check(out_snirf))
@@ -1288,6 +1296,7 @@ def main(argv=None):
                 rr['regular_time_from_frame'] = src.meta['_regular_time_from_frame']
             # sidecars
             side = bw.nirs_sidecar(out, p['task'], cfg.get('sidecar_extra'))
+            side.update(facts_mod.sidecar(cfg))
             if cfg.get('epochs'):
                 # one released epoch per file (BIDS RecordingType epoched + EpochLength)
                 side['RecordingType'] = 'epoched'
@@ -1327,6 +1336,7 @@ def main(argv=None):
                                                  '; which channels are short is not stated in the source')
                 bw.write_json(os.path.join(ddir, stem + '_nirs.json'), side)
                 rr.setdefault('notes', []).append('ShortChannelCount moved to ShortChannelCountNote (no short_channel column)')
+            rows = facts_mod.channels_units(h, rows, cfg)
             bw.write_tsv(os.path.join(ddir, stem + '_channels.tsv'), h, rows)
             est = {}
             h, rows = bw.events_rows(out, est)
@@ -1478,6 +1488,8 @@ def main(argv=None):
     report['subjects'] = len(subs)
     report['subjects_census'] = row.get('subjects_measured')
     report['subjects_expected'] = cfg.get('subjects_expected')
+    # runs whose source stim marks run past the signal (stated in known_issues with evidence): gate warns instead of failing
+    report['events_beyond_recording_ok'] = list(cfg.get('events_beyond_recording_ok') or [])
     if cfg.get('acq_same_recording'):
         # dataset config: files that differ only in acq are one acquisition stored twice (e.g. raw moments and
         # processed moments): the duration is counted once per sub/ses/task/run
@@ -1547,6 +1559,9 @@ def main(argv=None):
                                    'rt_all')}
     summ['converter_commit'] = a.commit
     bw.write_json(os.path.join(a.out, 'code', 'summary.json'), summ)
+    if facts_mod.code_json(cfg):
+        bw.write_json(os.path.join(a.out, 'code', 'facts.json'), facts_mod.code_json(cfg))
+        report['facts'] = {k: {'value': v['value'], 'confidence': v['confidence']} for k, v in cfg['facts'].items()}
     bw.write_json(os.path.join(a.work, 'conversion_report.json'), report)
     tf = os.path.join(a.work, 'forbidden_tokens.txt')
     with open(tf, 'w', encoding='utf-8') as f:

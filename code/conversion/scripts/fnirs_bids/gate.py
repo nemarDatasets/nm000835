@@ -131,6 +131,13 @@ def main(argv=None):
     # stay allowed. Not caught: onsets in samples at <= ~2 Hz sampling.
     late = [r.get('bids', '?') for r in ok if r.get('events_max_onset_s') is not None and r.get('duration_s')
             and float(r['events_max_onset_s']) > 2 * float(r['duration_s']) + 10]
+    allow = set(rep.get('events_beyond_recording_ok') or [])
+    if allow:
+        kept = [b for b in late if b in allow]
+        if kept:
+            warn.append(f'events onsets beyond the recording in {len(kept)} runs listed in config events_beyond_recording_ok '
+                        '(source stim marks past the signal, stated in Known issues)')
+        late = [b for b in late if b not in allow]
     g['events']['onsets_beyond_recording'] = len(late)
     g['events']['onset_unparsable'] = sum(int(r.get('events_onset_unparsable') or 0) for r in ok)
     if late:

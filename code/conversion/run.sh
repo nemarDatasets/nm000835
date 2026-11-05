@@ -1,5 +1,5 @@
 #!/usr/bin/env bash
-# Re-run the BIDS conversion of mendeley_tsfs9fhn5y from sourcedata/mendeley_tsfs9fhn5y/ (converter commit ca02b73ce3).
+# Re-run the BIDS conversion of mendeley_tsfs9fhn5y from sourcedata/mendeley_tsfs9fhn5y/ (converter commit 518b640682).
 # usage: bash code/conversion/run.sh <deposit root (this dataset)> <new output dir> [work dir]
 # Needs python 3.12 with code/conversion/requirements.txt. The converter reads the census record of the release
 # (code/conversion/inputs/); reproduce.py points it at sourcedata/mendeley_tsfs9fhn5y/ instead of the campaign path
@@ -9,4 +9,4 @@ ROOT=$(cd "$1" && pwd); OUT=$2; WORK=${3:-$(mktemp -d)}
 HERE=$ROOT/code/conversion
 cd "$HERE/scripts"
 python "$HERE/reproduce.py" --id mendeley_tsfs9fhn5y --source "$ROOT/sourcedata/mendeley_tsfs9fhn5y" --inputs "$HERE/inputs" \
-  --out "$OUT" --work "$WORK" --config "fnirs_bids/configs/mendeley_tsfs9fhn5y.json" --commit ca02b73ce3
+  --out "$OUT" --work "$WORK" --config "fnirs_bids/configs/mendeley_tsfs9fhn5y.json" --commit 518b640682

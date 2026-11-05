@@ -2,8 +2,8 @@
 
 - cid: mendeley:tsfs9fhn5y | family: table | census format: generic:csv | device: unknown | licence: CC-BY-4.0 | census hours 16.83 | census participants 21
 - BIDS tree: /voyager/ceph/groups/sdp190/bpinto/fnirs-bids-20261104/work/mendeley_tsfs9fhn5y/bids
-- converter snapshot: /voyager/ceph/groups/sdp190/bpinto/fnirs-bids-20261104/code/1705619bfe/scripts/fnirs_bids (commit 1705619bfe)
-- dataset config: /voyager/ceph/groups/sdp190/bpinto/fnirs-bids-20261104/code/1705619bfe/scripts/fnirs_bids/configs/mendeley_tsfs9fhn5y.json
+- converter snapshot: /voyager/ceph/groups/sdp190/bpinto/fnirs-bids-20261104/code/ca02b73ce3/scripts/fnirs_bids (commit ca02b73ce3)
+- dataset config: /voyager/ceph/groups/sdp190/bpinto/fnirs-bids-20261104/code/ca02b73ce3/scripts/fnirs_bids/configs/mendeley_tsfs9fhn5y.json
 
 ## Gate report
 ```json
@@ -46,7 +46,7 @@
   "tokens_checked": 0
  },
  "files": 222,
- "bytes": 474993614,
+ "bytes": 474993809,
  "subjects": 30,
  "hours": 16.518,
  "verdict": "GATE_OK",
@@ -65,6 +65,10 @@
 - aggregates over recordings: {'data_exact': 39, 'time_equal': 39, 'mne_ok': 39, 'optodes_differ_from_first_run': 0, 'pos_dim_0': 39, 'events_from_reader_stim': 39}
 
 ## Tree (top level + first subject; tree total 222 files)
+- .bidsignore
+- .git
+- .gitignore
+- .nemar
 - README
 - code
 - dataset_description.json
@@ -86,10 +90,6 @@
 - sub-14
 - sub-15
 - sub-16
-- sub-17
-- sub-18
-- sub-19
-- sub-20
 
 ## dataset_description.json
 ```
@@ -112,7 +112,7 @@
   "GeneratedBy": [
     {
       "Name": "fnirs_bids converter (ieeg-discovery-agent, scripts/fnirs_bids)",
-      "Version": "1705619bfe",
+      "Version": "ca02b73ce3",
       "CodeURL": "https://github.com/bruAristimunha/ieeg-discovery-agent/tree/fnirs-bids/scripts/fnirs_bids",
       "Description": "Conversion of the public release to BIDS-NIRS for a private NEMAR copy"
     }
@@ -202,7 +202,7 @@ The dataset procured by this research was used to systematically identify the re
 
 - Recordings converted: 39 of 39 selected (table files in the release); subjects: 30; total duration: 16.518 h.
 - fNIRS recording files found by the census, by format: {'table': 234}. Only the table files were converted.
-- Other files in the release, not converted (file type: count, from the census inventory): {'csv': 235, 'edf': 78, 'png': 1, 'xlsx': 1, 'ced': 1}. They stay available from the source repository.
+- Other files in the release, not converted (file type: count, from the census inventory): {'edf': 78, 'csv': 1, 'png': 1, 'xlsx': 1, 'ced': 1}. They stay available from the source repository.
 - Tasks (BIDS task labels): implicitlearning.
 - Signal type (census): Hb concentration (table names/headers).
 - BIDS channel types in the converted files (channel count over all runs): {'NIRSCWHBO': 1872, 'NIRSCWHBR': 1872}. channels.tsv units are n/a unless the SNIRF file states a dataUnit.
@@ -220,6 +220,10 @@ The dataset procured by this research was used to systematically identify the re
 - 39 of 39 converted files open with mne.io.read_raw_snirf (MNE-Python).
 - Original files are not included under sourcedata/ in this copy (they keep acquisition dates and source folder names that this copy removes); they remain available from the source repository.
 - Notes from the readers: HbT channels that equal HbO+HbR of the same source-detector pair (relative difference <= 1e-4) are not converted, because mne.io.read_raw_snirf reads processed SNIRF only as optical density or HbO/HbR (dataset config exclude_hbt); Hitachi ETG HBA csv exports (probes [1, 2]; Hb kinds per probe merged into one run); source/detector indices are channel numbers with probe offsets; Mark column -> events; the clock-time column is not converted (time = sample index x Sampling Period); probe wavelengths [695.0, 830.0] nm (hemoglobin-only source file) from source_file: Wave[nm],695,830 (release: *_HBA_Probe*_{Oxy,Deoxy,Total}.csv line 21; the one csv without it is "fNIRS to EEG Electrode channels reference.csv" (not a recording)).
+
+## Known issues
+
+- The release does not state the unit of the HbO/HbR values: channels.tsv gives units n/a and the values are stored as released (their magnitudes alone do not identify the unit).
 
 ## Optode positions
 
