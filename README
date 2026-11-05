@@ -1,0 +1,62 @@
+# Simultaneous EEG-fNIRS Data on Learning Capability via Implicit Learning Induced by Cognitive Tasks
+
+Private NEMAR copy of a public fNIRS data release, converted to BIDS-NIRS (BIDS 1.10, SNIRF). It is not for publication by this deposit; please obtain and cite the original release.
+
+## Original description (repository metadata, shortened)
+
+The dataset procured by this research was used to systematically identify the relationship between implicit learning events and neurological signals’ characteristics by measuring the participant’s brain state as they performed cognitive tasks experiments. Implicit learning is the ability to learn [...]
+
+## Source
+
+- Repository: mendeley (mendeley:tsfs9fhn5y)
+- Dataset DOI: https://doi.org/10.17632/tsfs9fhn5y
+- URL: https://data.mendeley.com/datasets/tsfs9fhn5y
+- Creators (repository metadata): Kaewkamnerdpong, Boonserm; Angsuwatanakul, Thanate; Iramina, Keiji; Chaiyanan, Chayapol
+- Publication year: 2026
+- Licence stated by the source: CC-BY-4.0 (https://creativecommons.org/licenses/by/4.0/legalcode)
+- Associated paper: doi:10.3390/data10080131 (Simultaneous EEG-fNIRS Data on Learning Capability via Implicit Learning Induced by Cognitive Tasks) [repository metadata (DOI in repository text)]
+
+## Contents of this copy
+
+- Recordings converted: 39 of 39 selected (table files in the release); subjects: 30; total duration: 16.518 h.
+- fNIRS recording files found by the census, by format: {'table': 234}. Only the table files were converted.
+- Other files in the release, not converted (file type: count, from the census inventory): {'edf': 78, 'csv': 1, 'png': 1, 'xlsx': 1, 'ced': 1}. They stay available from the source repository.
+- Tasks (BIDS task labels): implicitlearning.
+- Signal type (census): Hb concentration (table names/headers).
+- BIDS channel types in the converted files (channel count over all runs): {'NIRSCWHBO': 1872, 'NIRSCWHBR': 1872}. channels.tsv units are n/a unless the SNIRF file states a dataUnit.
+
+## Participants
+
+- participants.tsv lists the 30 converted subjects. Columns age, sex come from the source participants.tsv or the recording file headers (30 subjects).
+- Census value, age range: 21-29 years (source: metadata/paper text).
+
+## Conversion
+
+- Hitachi ETG csv exports were written to SNIRF 1.1. Hemoglobin columns became processed channels (SNIRF dataType 99999 with dataTypeLabel HbO/HbR; BIDS types NIRSCWHBO/NIRSCWHBR; the HbT columns were left out, see the notes); values are unchanged. The tables carry no probe pair list, so source/detector indices are the channel numbers of the export (S<k>_D<k>), not optode identities; no positions are stored (optodes n/a). Event codes from the marker (or Task) column became stim groups.
+- Subject labels: plain source codes are kept; other source codes (names, initials, dates in folder names) are replaced by p###. The source-file -> BIDS mapping is kept by the depositor and not included.
+- No signal was filtered, resampled, cropped or rescaled. The conversion was checked by re-reading every output SNIRF and comparing samples, time vector and channel list with the source file (all equal; for channels left out by the dataset config, see the notes, the comparison is with the source without them), and by counting events independently in the source.
+- 39 of 39 converted files open with mne.io.read_raw_snirf (MNE-Python).
+- Original files are not included under sourcedata/ in this copy (they keep acquisition dates and source folder names that this copy removes); they remain available from the source repository.
+- Notes from the readers: HbT channels that equal HbO+HbR of the same source-detector pair (relative difference <= 1e-4) are not converted, because mne.io.read_raw_snirf reads processed SNIRF only as optical density or HbO/HbR (dataset config exclude_hbt); Hitachi ETG HBA csv exports (probes [1, 2]; Hb kinds per probe merged into one run); source/detector indices are channel numbers with probe offsets; Mark column -> events; the clock-time column is not converted (time = sample index x Sampling Period); probe wavelengths [695.0, 830.0] nm (hemoglobin-only source file) from source_file: Wave[nm],695,830 (release: *_HBA_Probe*_{Oxy,Deoxy,Total}.csv line 21; the one csv without it is "fNIRS to EEG Electrode channels reference.csv" (not a recording)).
+
+## Known issues
+
+- The release does not state the unit of the HbO/HbR values: channels.tsv gives units n/a and the values are stored as released (their magnitudes alone do not identify the unit).
+
+## Optode positions
+
+- The converted recording files carry no optode positions. Probe layouts or positions kept in other files of the release (for example probeInfo.mat or layout files) are not converted; optodes.tsv lists the optodes with n/a coordinates.
+- Census position class: (c) 2D layout only.
+
+## Events
+
+- 36724 events over all runs, one events.tsv per run with events; trial_type is the stimulus name in the source file.
+- Source read-me: Mark 1 = a question was asked; Mark 2 = the answer to the preceding question was given; consecutive 1s mean an unanswered question.
+
+## Known gaps
+
+- Source read-me: channels marked (-) in 'fNIRS to EEG Electrode channels reference.csv' have reversed polarity for all their data (CH4, CH8, CH10, CH11, CH12, CH16, CH21 of probe 1 and of probe 2). Values were copied unchanged; flip the sign of these channels before analysis..
+- The exported Hb data carry the device's 0.1 s moving average (source header)..
+- The source maps fNIRS channels to nearby 10-20 EEG sites (2D, no coordinates); see 'fNIRS to EEG Electrode channels reference.csv' in the source release..
+- Simultaneous EEG (EDF) and event text files are not converted..
+

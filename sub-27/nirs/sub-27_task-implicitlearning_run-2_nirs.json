@@ -1,0 +1,10 @@
+{
+  "TaskName": "implicitlearning",
+  "SamplingFrequency": 10.0,
+  "NIRSChannelCount": 96,
+  "NIRSSourceOptodeCount": 48,
+  "NIRSDetectorOptodeCount": 48,
+  "RecordingDuration": 1026.3,
+  "RecordingType": "continuous",
+  "Manufacturer": "Hitachi"
+}
