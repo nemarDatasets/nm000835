@@ -69,7 +69,15 @@ Acquisition facts that the recording files do not state, with where each value c
 - Source read-me: channels marked (-) in 'fNIRS to EEG Electrode channels reference.csv' have reversed polarity for all their data (CH4, CH8, CH10, CH11, CH12, CH16, CH21 of probe 1 and of probe 2). Values were copied unchanged; flip the sign of these channels before analysis..
 - The exported Hb data carry the device's 0.1 s moving average (source header)..
 - The source maps fNIRS channels to nearby 10-20 EEG sites (2D, no coordinates); see 'fNIRS to EEG Electrode channels reference.csv' in the source release..
-- Simultaneous EEG (EDF) and event text files are not converted..
+- The simultaneous EEG (the Truncated_* EDF files, with the authors' event tables) is included (section 'EEG (added to this copy)'); the full-length Raw_* EDF exports are not.
+
+## EEG (added to this copy)
+
+- The release has two EDF versions of each EEG recording: Raw_* (full-length exports; 10 of them carry the amplifier's default input names instead of the cap positions, and task triggers only as analog channels) and Truncated_* (the same recordings cut to the task by the authors, all with the cap labels, with the authors' event tables Event_*_sepQ.txt). The 39 Truncated recordings (30 subjects, one per fNIRS run; part <k> = run-<k> where the fNIRS recording is split) were added under sub-*/eeg/. Total duration 16.132 h; sampling rate 1000.0 Hz. The Raw_* files stay in the source release.
+- The EDF data records are the release's bytes (checked for all 39 files); only the EDF header was anonymised (patient and recording fields 'X', start date by the convention of this copy).
+- Channels (counts over all recordings): {'eeg': 1248, 'misc': 195}. The 32 electrodes listed in the release's LocationCap32.ced are EEG; 'E', 'DC09', 'EEG Mark1', 'EEG Mark2' and 'Events/Markers' (an amplifier input outside the cap list, trigger and marker channels) are MISC. Units: microvolts as stated in the EDF headers (MNE reads volts). Median absolute EEG value per recording 12.891-78.906 microvolts; median absolute deviation from the channel median 8.398-64.648 microvolts; median sample-to-sample change 0.684-4.687 microvolts (first 60 s).
+- Events: the authors' event tables (begin; Q1-Q4 = question; ans = answer; latency in seconds from the start of the Truncated file; 1 of the tables are UTF-16 encoded and were read as such). 813 rows without an event type were left out. 91 table rows lie after the end of their EDF file and were left out (sub-06: 50, sub-08 run-2: 39, sub-03: 2).  Sync with the fNIRS marks of the same run (1 = question, 2 = answer; EEG events other than 'begin', one constant offset per run, tolerance 0.1 s or 1.5 fNIRS samples, whichever is larger): 39 shared.  Per-run numbers are in code/modalities/eeg_report.json.
+- PowerLineFrequency: from the EEG spectrum of each recording (n/a where neither 50 nor 60 Hz stands out); EEGReference: not stated in the release (n/a).
 
 ## Source data, code and quality checks (version 1.0.3)
 

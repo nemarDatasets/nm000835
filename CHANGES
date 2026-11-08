@@ -1,3 +1,5 @@
+1.0.4
+  - Added EEG: 39 EDF recordings (30 subjects, one per fNIRS run; the authors' Truncated_* versions with the cap labels) under sub-*/eeg/, copied with anonymised EDF headers; events from the authors' event tables; code/modalities/ (converter and per-run report); README section 'EEG (added to this copy)'; dataset_description GeneratedBy entry for the conversion.
 1.0.3
   - sourcedata/mendeley_tsfs9fhn5y/ unchanged (357 files).
   - code/, code/qc/ refreshed; code/processing/ (config.py + fnirs_pipeline.py, one-command fNIRS processing) added or refreshed.
