@@ -2,8 +2,8 @@
   "version": "2.0",
   "pipeline_stage": "validated",
   "title": "Simultaneous EEG-fNIRS during implicit learning tasks (Chaiyanan et al. 2025)",
-  "description": "Simultaneous EEG and functional near-infrared spectroscopy (fNIRS) recordings collected from 30 participants aged 21-29 while they performed cognitive tasks designed to induce implicit learning. The dataset supports investigation of the relationship between implicit learning events and the characteristics of neural and hemodynamic signals. This copy contains the fNIRS recordings, converted to BIDS-NIRS (SNIRF) as HbO/HbR concentration-change time series with question/answer event markers.",
-  "methods_description": "Hemodynamic activity was recorded with a Hitachi ETG-7100 optical topography system at 10 Hz using two 24-channel probes (wavelengths 695 and 830 nm), simultaneously with EEG. Participants performed a question-and-answer cognitive task, with event marks for question onset and answer. Hemoglobin values are in mM·mm and were converted to SNIRF without filtering or resampling.",
+  "description": "Simultaneous EEG and functional near-infrared spectroscopy (fNIRS) recordings from 30 participants (aged 21-29) performing cognitive tasks designed to induce implicit learning. The dataset supports study of the relationship between implicit learning events and neurophysiological signal characteristics. fNIRS data were recorded with a Hitachi ETG-7100 and are provided in BIDS-NIRS (SNIRF) format with event markers for questions and answers, alongside EEG recordings.",
+  "methods_description": "Hemodynamic activity was measured with a Hitachi ETG-7100 optical topography system at 10 Hz using wavelengths of 695 and 830 nm, with two probes of 24 channels each. Oxy- and deoxy-hemoglobin changes (mM·mm) were converted to SNIRF. EEG was recorded simultaneously. Event markers code questions asked and answers given during the implicit learning task.",
   "license": "CC-BY-4.0",
   "dataset_type": "raw",
   "authors": {
@@ -50,18 +50,15 @@
       "term": "implicit learning"
     },
     {
-      "term": "Learning",
-      "subject_scheme": "MeSH",
-      "value_uri": "http://id.nlm.nih.gov/mesh/D007858"
-    },
-    {
       "term": "cognitive tasks"
     },
     {
-      "term": "hemoglobin concentration"
+      "term": "hemodynamic activity"
     },
     {
-      "term": "multimodal neuroimaging"
+      "term": "Learning",
+      "subject_scheme": "MeSH",
+      "value_uri": "http://id.nlm.nih.gov/mesh/D007858"
     }
   ],
   "related_identifiers": [
@@ -87,12 +84,13 @@
     }
   ],
   "resource_type_general": "Dataset",
-  "resource_type_specific": "fNIRS Dataset",
+  "resource_type_specific": "EEG Dataset",
   "modalities": [
+    "eeg",
     "nirs"
   ],
   "sizes": [
-    "9.65 GB (396 files)"
+    "13.50 GB (434 files)"
   ],
   "formats": [
     ".ced",
@@ -108,5 +106,5 @@
     ".txt",
     ".xlsx"
   ],
-  "source_hash": "efb0145b4050661918126f334a7e3e40b11592ef3d6bd4e9fa1707635babe6c4"
+  "source_hash": "24906929075e0ca02e67275dd3661faff11bb1523dc8bcd4989f5acf5977b432"
 }
