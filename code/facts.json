@@ -33,6 +33,37 @@
       "confidence": "stated",
       "source": "a release file (.csv) lines 20,41",
       "quote": "Mode,4x4 | Probe2(Oxy),CH1,...,CH24,Mark,Time,BodyMovement,RemovalMark,PreScan"
+    },
+    "participants.n": {
+      "value": 30,
+      "confidence": "stated",
+      "source": "repository record doi:10.17632/tsfs9fhn5y, record > description (Abstract), paragraph 5 (paper/report match 2026-11-08)",
+      "quote": "This dataset comprised EEG and fNIRS data from thirty healthy adults (age 21-29)",
+      "note": "paper/report match verdict agree: the deposited data agree"
+    },
+    "participants.age_range": {
+      "value": [
+        21,
+        29
+      ],
+      "confidence": "stated",
+      "source": "repository record doi:10.17632/tsfs9fhn5y, record > description (Abstract), paragraph 5 (paper/report match 2026-11-08)",
+      "quote": "This dataset comprised EEG and fNIRS data from thirty healthy adults (age 21-29)",
+      "note": "paper/report match verdict agree: the deposited data agree"
+    },
+    "participants.age_unit": {
+      "value": "years",
+      "confidence": "stated",
+      "source": "repository record doi:10.17632/tsfs9fhn5y, record > description (Abstract), paragraph 5 (paper/report match 2026-11-08)",
+      "quote": "This dataset comprised EEG and fNIRS data from thirty healthy adults (age 21-29)",
+      "note": "paper/report match verdict agree: the deposited data agree (unit implied)"
+    },
+    "participants.population": {
+      "value": "adults",
+      "confidence": "stated",
+      "source": "repository record doi:10.17632/tsfs9fhn5y, record > description (Abstract), paragraph 5 (paper/report match 2026-11-08)",
+      "quote": "This dataset comprised EEG and fNIRS data from thirty healthy adults (age 21-29)",
+      "note": "paper/report match verdict fill: not in the BIDS metadata of this deposit"
     }
   },
   "confidence_classes": {
