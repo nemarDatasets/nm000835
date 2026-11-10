@@ -35,5 +35,8 @@
     }
   ],
   "HowToAcknowledge": "Please cite the original data release and the associated paper (doi:10.3390/data10080131).",
-  "DatasetVersion": "1.0.4"
+  "DatasetVersion": "1.0.4",
+  "Funding": [
+    "Faculty of Engineering, King Mongkut's University of Technology Thonburi"
+  ]
 }
