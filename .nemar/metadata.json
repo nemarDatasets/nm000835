@@ -2,8 +2,8 @@
   "version": "2.0",
   "pipeline_stage": "validated",
   "title": "Simultaneous EEG-fNIRS during implicit learning tasks (Chaiyanan et al. 2025)",
-  "description": "Simultaneous EEG and functional near-infrared spectroscopy (fNIRS) recordings from 30 participants (aged 21-29) performing cognitive tasks designed to induce implicit learning. The dataset supports study of the relationship between implicit learning events and neurophysiological signal characteristics. fNIRS data were recorded with a Hitachi ETG-7100 and are provided in BIDS-NIRS (SNIRF) format with event markers for questions and answers, alongside EEG recordings.",
-  "methods_description": "Hemodynamic activity was measured with a Hitachi ETG-7100 optical topography system at 10 Hz using wavelengths of 695 and 830 nm, with two probes of 24 channels each. Oxy- and deoxy-hemoglobin changes (mM·mm) were converted to SNIRF. EEG was recorded simultaneously. Event markers code questions asked and answers given during the implicit learning task.",
+  "description": "Simultaneous EEG and functional near-infrared spectroscopy (fNIRS) recordings from 30 participants aged 21-29 performing cognitive question-and-answer tasks designed to induce implicit learning. The dataset supports study of the relationship between implicit learning events and neurological signal characteristics. fNIRS data were recorded with a Hitachi ETG-7100 system and are provided as BIDS-NIRS (SNIRF) files with HbO/HbR channels and event markers, alongside the EEG recordings of the same release.",
+  "methods_description": "Hemodynamic activity was measured with a Hitachi ETG-7100 optical topography system at 10 Hz (wavelengths 695 and 830 nm, 24 channels per probe, two probes) while participants answered questions in an implicit learning task. Hemoglobin values are in mM*mm. Event markers denote question onset and answer given. EEG was recorded simultaneously.",
   "license": "CC-BY-4.0",
   "dataset_type": "raw",
   "authors": {
@@ -59,6 +59,11 @@
       "term": "Learning",
       "subject_scheme": "MeSH",
       "value_uri": "http://id.nlm.nih.gov/mesh/D007858"
+    },
+    {
+      "term": "Spectroscopy, Near-Infrared",
+      "subject_scheme": "MeSH",
+      "value_uri": "http://id.nlm.nih.gov/mesh/D019265"
     }
   ],
   "related_identifiers": [
@@ -106,5 +111,10 @@
     ".txt",
     ".xlsx"
   ],
-  "source_hash": "24906929075e0ca02e67275dd3661faff11bb1523dc8bcd4989f5acf5977b432"
+  "funding_references": [
+    {
+      "funder_name": "Faculty of Engineering, King Mongkut's University of Technology Thonburi"
+    }
+  ],
+  "source_hash": "bf91ac1f6ff5077b4d66ca2e195a5c870c20a17064a10230717e71663c8d463e"
 }
