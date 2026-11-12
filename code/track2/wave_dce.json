@@ -1,0 +1,311 @@
+{
+ "base": "125132445516717203db8cba756d6a4e1cecd560",
+ "code_version": "a17591289f1dda71b4838fa56f2f093f1352b59f manifest_sha256=ca481ff5ff41d5d956df9545dfc9539f90f2e34dd72dd1d8e2d4577ffb4e4984",
+ "inputs": {
+  "C": {
+   "base": "125132445516717203db8cba756d6a4e1cecd560",
+   "json_sha256": "0dc874247ca1bb836a69707448a2caefae66fca2edc69afb6dd5dcf942a362d4",
+   "path": "/voyager/ceph/groups/sdp190/bpinto/fnirs-bids-20261104/audit317/wave_c_1111/levels/nm000835.json",
+   "ready_sha256": "69bc19c7d99d1548c2976c4e00f52cbfeb39f394df82f1084f98f98d8fabc825"
+  }
+ },
+ "payloads_added": [
+  "C"
+ ],
+ "payloads_skipped": {},
+ "results": {
+  "C": {
+   "codes_added": 600,
+   "column": "trial_type",
+   "evidence": [
+    {
+     "code": "1",
+     "quote": "When mark indicated \"1\", it means this is when the question was asked.",
+     "source": "sourcedata/mendeley_tsfs9fhn5y/fNIRS Read Me Excel file.txt"
+    },
+    {
+     "code": "2",
+     "quote": "When mark indicated \"2\", it means this is when the answer was answered for the preceding question event.",
+     "source": "sourcedata/mendeley_tsfs9fhn5y/fNIRS Read Me Excel file.txt"
+    },
+    {
+     "code": "*",
+     "finding": "round 1: 2 code(s) with a stated meaning, unmapped 0.",
+     "quote": "",
+     "source": "C/levels/nm000835.json (wave C round 1, READY; snapshot C/c2/r1_snapshot)"
+    },
+    {
+     "code": "*",
+     "finding": "event_codes status partial; mapped 3; papers: 10.3390/data10080131 (not_accessible); 10.17632/tsfs9fhn5y (deposit_txt)",
+     "quote": "",
+     "source": "audit317/paper_montage_1111/evidence/nm000835.json (paper round, miner E1)"
+    }
+   ],
+   "existing_differs": 0,
+   "files_changed": [
+    "sub-01/eeg/sub-01_task-implicitlearning_events.json",
+    "sub-02/eeg/sub-02_task-implicitlearning_events.json",
+    "sub-03/eeg/sub-03_task-implicitlearning_events.json",
+    "sub-04/eeg/sub-04_task-implicitlearning_events.json",
+    "sub-05/eeg/sub-05_task-implicitlearning_events.json",
+    "sub-06/eeg/sub-06_task-implicitlearning_events.json",
+    "sub-07/eeg/sub-07_task-implicitlearning_events.json",
+    "sub-08/eeg/sub-08_task-implicitlearning_run-1_events.json",
+    "sub-08/eeg/sub-08_task-implicitlearning_run-2_events.json",
+    "sub-09/eeg/sub-09_task-implicitlearning_events.json",
+    "sub-10/eeg/sub-10_task-implicitlearning_run-1_events.json",
+    "sub-10/eeg/sub-10_task-implicitlearning_run-2_events.json",
+    "sub-11/eeg/sub-11_task-implicitlearning_events.json",
+    "sub-12/eeg/sub-12_task-implicitlearning_events.json",
+    "sub-13/eeg/sub-13_task-implicitlearning_run-1_events.json",
+    "sub-13/eeg/sub-13_task-implicitlearning_run-2_events.json",
+    "sub-14/eeg/sub-14_task-implicitlearning_events.json",
+    "sub-15/eeg/sub-15_task-implicitlearning_events.json",
+    "sub-16/eeg/sub-16_task-implicitlearning_events.json",
+    "sub-17/eeg/sub-17_task-implicitlearning_events.json",
+    "sub-18/eeg/sub-18_task-implicitlearning_events.json",
+    "sub-19/eeg/sub-19_task-implicitlearning_run-1_events.json",
+    "sub-19/eeg/sub-19_task-implicitlearning_run-2_events.json",
+    "sub-20/eeg/sub-20_task-implicitlearning_events.json",
+    "sub-21/eeg/sub-21_task-implicitlearning_run-1_events.json",
+    "sub-21/eeg/sub-21_task-implicitlearning_run-2_events.json",
+    "sub-22/eeg/sub-22_task-implicitlearning_run-1_events.json",
+    "sub-22/eeg/sub-22_task-implicitlearning_run-2_events.json",
+    "sub-23/eeg/sub-23_task-implicitlearning_run-1_events.json",
+    "sub-23/eeg/sub-23_task-implicitlearning_run-2_events.json",
+    "sub-24/eeg/sub-24_task-implicitlearning_events.json",
+    "sub-25/eeg/sub-25_task-implicitlearning_events.json",
+    "sub-26/eeg/sub-26_task-implicitlearning_events.json",
+    "sub-27/eeg/sub-27_task-implicitlearning_run-1_events.json",
+    "sub-27/eeg/sub-27_task-implicitlearning_run-2_events.json",
+    "sub-28/eeg/sub-28_task-implicitlearning_events.json",
+    "sub-29/eeg/sub-29_task-implicitlearning_run-1_events.json",
+    "sub-29/eeg/sub-29_task-implicitlearning_run-2_events.json",
+    "sub-30/eeg/sub-30_task-implicitlearning_events.json",
+    "task-implicitlearning_events.json"
+   ],
+   "n_levels": 15,
+   "payload_base": "125132445516717203db8cba756d6a4e1cecd560",
+   "per_file": [
+    {
+     "codes_added": 15,
+     "file": "sub-01/eeg/sub-01_task-implicitlearning_events.json",
+     "how": "Levels added"
+    },
+    {
+     "codes_added": 15,
+     "file": "sub-02/eeg/sub-02_task-implicitlearning_events.json",
+     "how": "Levels added"
+    },
+    {
+     "codes_added": 15,
+     "file": "sub-03/eeg/sub-03_task-implicitlearning_events.json",
+     "how": "Levels added"
+    },
+    {
+     "codes_added": 15,
+     "file": "sub-04/eeg/sub-04_task-implicitlearning_events.json",
+     "how": "Levels added"
+    },
+    {
+     "codes_added": 15,
+     "file": "sub-05/eeg/sub-05_task-implicitlearning_events.json",
+     "how": "Levels added"
+    },
+    {
+     "codes_added": 15,
+     "file": "sub-06/eeg/sub-06_task-implicitlearning_events.json",
+     "how": "Levels added"
+    },
+    {
+     "codes_added": 15,
+     "file": "sub-07/eeg/sub-07_task-implicitlearning_events.json",
+     "how": "Levels added"
+    },
+    {
+     "codes_added": 15,
+     "file": "sub-08/eeg/sub-08_task-implicitlearning_run-1_events.json",
+     "how": "Levels added"
+    },
+    {
+     "codes_added": 15,
+     "file": "sub-08/eeg/sub-08_task-implicitlearning_run-2_events.json",
+     "how": "Levels added"
+    },
+    {
+     "codes_added": 15,
+     "file": "sub-09/eeg/sub-09_task-implicitlearning_events.json",
+     "how": "Levels added"
+    },
+    {
+     "codes_added": 15,
+     "file": "sub-10/eeg/sub-10_task-implicitlearning_run-1_events.json",
+     "how": "Levels added"
+    },
+    {
+     "codes_added": 15,
+     "file": "sub-10/eeg/sub-10_task-implicitlearning_run-2_events.json",
+     "how": "Levels added"
+    },
+    {
+     "codes_added": 15,
+     "file": "sub-11/eeg/sub-11_task-implicitlearning_events.json",
+     "how": "Levels added"
+    },
+    {
+     "codes_added": 15,
+     "file": "sub-12/eeg/sub-12_task-implicitlearning_events.json",
+     "how": "Levels added"
+    },
+    {
+     "codes_added": 15,
+     "file": "sub-13/eeg/sub-13_task-implicitlearning_run-1_events.json",
+     "how": "Levels added"
+    },
+    {
+     "codes_added": 15,
+     "file": "sub-13/eeg/sub-13_task-implicitlearning_run-2_events.json",
+     "how": "Levels added"
+    },
+    {
+     "codes_added": 15,
+     "file": "sub-14/eeg/sub-14_task-implicitlearning_events.json",
+     "how": "Levels added"
+    },
+    {
+     "codes_added": 15,
+     "file": "sub-15/eeg/sub-15_task-implicitlearning_events.json",
+     "how": "Levels added"
+    },
+    {
+     "codes_added": 15,
+     "file": "sub-16/eeg/sub-16_task-implicitlearning_events.json",
+     "how": "Levels added"
+    },
+    {
+     "codes_added": 15,
+     "file": "sub-17/eeg/sub-17_task-implicitlearning_events.json",
+     "how": "Levels added"
+    },
+    {
+     "codes_added": 15,
+     "file": "sub-18/eeg/sub-18_task-implicitlearning_events.json",
+     "how": "Levels added"
+    },
+    {
+     "codes_added": 15,
+     "file": "sub-19/eeg/sub-19_task-implicitlearning_run-1_events.json",
+     "how": "Levels added"
+    },
+    {
+     "codes_added": 15,
+     "file": "sub-19/eeg/sub-19_task-implicitlearning_run-2_events.json",
+     "how": "Levels added"
+    },
+    {
+     "codes_added": 15,
+     "file": "sub-20/eeg/sub-20_task-implicitlearning_events.json",
+     "how": "Levels added"
+    },
+    {
+     "codes_added": 15,
+     "file": "sub-21/eeg/sub-21_task-implicitlearning_run-1_events.json",
+     "how": "Levels added"
+    },
+    {
+     "codes_added": 15,
+     "file": "sub-21/eeg/sub-21_task-implicitlearning_run-2_events.json",
+     "how": "Levels added"
+    },
+    {
+     "codes_added": 15,
+     "file": "sub-22/eeg/sub-22_task-implicitlearning_run-1_events.json",
+     "how": "Levels added"
+    },
+    {
+     "codes_added": 15,
+     "file": "sub-22/eeg/sub-22_task-implicitlearning_run-2_events.json",
+     "how": "Levels added"
+    },
+    {
+     "codes_added": 15,
+     "file": "sub-23/eeg/sub-23_task-implicitlearning_run-1_events.json",
+     "how": "Levels added"
+    },
+    {
+     "codes_added": 15,
+     "file": "sub-23/eeg/sub-23_task-implicitlearning_run-2_events.json",
+     "how": "Levels added"
+    },
+    {
+     "codes_added": 15,
+     "file": "sub-24/eeg/sub-24_task-implicitlearning_events.json",
+     "how": "Levels added"
+    },
+    {
+     "codes_added": 15,
+     "file": "sub-25/eeg/sub-25_task-implicitlearning_events.json",
+     "how": "Levels added"
+    },
+    {
+     "codes_added": 15,
+     "file": "sub-26/eeg/sub-26_task-implicitlearning_events.json",
+     "how": "Levels added"
+    },
+    {
+     "codes_added": 15,
+     "file": "sub-27/eeg/sub-27_task-implicitlearning_run-1_events.json",
+     "how": "Levels added"
+    },
+    {
+     "codes_added": 15,
+     "file": "sub-27/eeg/sub-27_task-implicitlearning_run-2_events.json",
+     "how": "Levels added"
+    },
+    {
+     "codes_added": 15,
+     "file": "sub-28/eeg/sub-28_task-implicitlearning_events.json",
+     "how": "Levels added"
+    },
+    {
+     "codes_added": 15,
+     "file": "sub-29/eeg/sub-29_task-implicitlearning_run-1_events.json",
+     "how": "Levels added"
+    },
+    {
+     "codes_added": 15,
+     "file": "sub-29/eeg/sub-29_task-implicitlearning_run-2_events.json",
+     "how": "Levels added"
+    },
+    {
+     "codes_added": 15,
+     "file": "sub-30/eeg/sub-30_task-implicitlearning_events.json",
+     "how": "Levels added"
+    },
+    {
+     "codes_added": 15,
+     "file": "task-implicitlearning_events.json",
+     "how": "Levels added"
+    }
+   ],
+   "status": "added",
+   "unmapped": [
+    "nan",
+    "Q1",
+    "Q2",
+    "Q3",
+    "Q4",
+    "ans",
+    "begin",
+    "error",
+    "qFour",
+    "qOne",
+    "qThree",
+    "qTwo",
+    "start"
+   ]
+  }
+ },
+ "rule": "additions only: new text files under derivatives/fnirs-montage/; Levels added to existing events.json files where the column had no Levels or a code was missing; participants.tsv columns added or n/a cells filled, descriptions added to participants.json; no existing key, value or cell changed; every payload checked for base drift against the live main this commit is built on",
+ "written_by": "fnirs_bids.track2_dce build-dce (private NEMAR enrichment, Track 2 wave DCE)"
+}

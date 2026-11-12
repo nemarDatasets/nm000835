@@ -14,6 +14,23 @@
         "Description": "The event code (also known as trigger code or event ID) associated with the event."
     },
     "trial_type": {
-        "Description": "The type, category, or name of the event."
+        "Description": "The type, category, or name of the event.",
+        "Levels": {
+            "1": "question asked",
+            "2": "answer given to the preceding question",
+            "nan": "meaning not stated in the source",
+            "Q1": "meaning not stated in the source",
+            "Q2": "meaning not stated in the source",
+            "Q3": "meaning not stated in the source",
+            "Q4": "meaning not stated in the source",
+            "ans": "meaning not stated in the source",
+            "begin": "meaning not stated in the source",
+            "error": "meaning not stated in the source",
+            "qFour": "meaning not stated in the source",
+            "qOne": "meaning not stated in the source",
+            "qThree": "meaning not stated in the source",
+            "qTwo": "meaning not stated in the source",
+            "start": "meaning not stated in the source"
+        }
     }
 }
