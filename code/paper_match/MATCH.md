@@ -1,7 +1,8 @@
 # Paper/report match of this deposit
 
+- Paper: Chaiyanan C, Angsuwatanakul T, Iramina K, Kaewkamnerdpong B (2025). Simultaneous EEG-fNIRS Data on Learning Capability via Implicit Learning Induced by Cognitive Tasks. Data 10, 131. https://doi.org/10.3390/data10080131
 - Repository record: Kaewkamnerdpong, Boonserm (first author) (2026). Simultaneous EEG-fNIRS Data on Learning Capability via Implicit Learning Induced by Cognitive Tasks. https://doi.org/10.17632/tsfs9fhn5y
-- Association: no-paper (data statement: Mendeley Data record of this release, citing the Data 2025 descriptor / deposit ReferencesAndLinks doi:10.17632/tsfs9fhn5y and doi:10.3390/data1 [...]; N: thirty healthy adults aged 21-29 / deposit Current exact main: 30 subjects; nirs39, eeg39; task: serial reaction time task (implicit learning) / deposit Current tasks {"implicitlearning": 39}; authors: Chaiyanan C., Angsuwatanakul T., Iramina K., Kaewkamnerdpong B. / deposit same four authors).
+- Association: confirmed: the release record names the paper ("Iramina, K.; Kaewkamnerdpong, B. Simultaneous EEG-fNIRS Data on Learning Capability via Implicit Learning Induced by Cognitive Tasks. Data 2025, 10, 131. https://doi.org/10.3390/data10080131"), which has the same title and the same four authors as the release, and the paper describes the same 30 healthy adults aged 21-29, recorded with simultaneous EEG and fNIRS during a serial reaction time task (implicit learning).
 - Checked against commit 40b441456f37 of this dataset.
 - Licence of the copy used: CC-BY.
 - Quotes are verbatim from the paper/report; quotes that the privacy screen flags are withheld (source/page kept).

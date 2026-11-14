@@ -25,7 +25,7 @@
   "meta": "text/nm000835.meta.json"
  },
  "association": {
-  "verdict": "no-paper",
+  "verdict": "confirmed",
   "evidence": [
    {
     "what": "data statement",
@@ -59,9 +59,25 @@
     "paper": "Chaiyanan C., Angsuwatanakul T., Iramina K., Kaewkamnerdpong B.",
     "deposit": "same four authors",
     "prior_deposit_snapshot": "same four authors"
+   },
+   {
+    "what": "data statement",
+    "paper": "the release record cites the Data 2025 descriptor of this dataset",
+    "deposit": "ReferencesAndLinks doi:10.17632/tsfs9fhn5y and doi:10.3390/data10080131",
+    "quote": "Iramina, K.; Kaewkamnerdpong, B. Simultaneous EEG-fNIRS Data on Learning Capability via Implicit Learning Induced by Cognitive Tasks. Data 2025, 10, 131. https://doi.org/10.3390/data10080131",
+    "location": "release record > description",
+    "source": "https://api.datacite.org/dois/10.17632%2Ftsfs9fhn5y [release record]"
+   },
+   {
+    "what": "N",
+    "paper": "thirty healthy adults aged 21-29; simultaneous EEG and fNIRS; serial reaction time task",
+    "deposit": "30 subjects; nirs and eeg recordings; task implicitlearning",
+    "quote": "We collected simultaneous electroencephalography and functional near-infrared spectroscopy data from thirty healthy adults (ages 21–29) performing a serial reaction time task designed to induce implicit learning.",
+    "location": "abstract",
+    "source": "https://api.crossref.org/works/10.3390/data10080131 [paper abstract, Crossref record]"
    }
   ],
-  "note": null
+  "note": "confirmed by the release record, which names the paper; same title, the same four authors, the same 30 healthy adults aged 21-29; the paper full text was not read (publisher pages refuse scripted access)"
  },
  "fields": [
   {
@@ -281,6 +297,22 @@
    "class": "none",
    "why": "no placement facts"
   },
-  "cap_rule": "no holder fact"
+  "cap_rule": "no holder fact",
+  "confirmed_paper": {
+   "title": "Simultaneous EEG-fNIRS Data on Learning Capability via Implicit Learning Induced by Cognitive Tasks",
+   "authors": [
+    "Chayapol Chaiyanan",
+    "Thanate Angsuwatanakul",
+    "Keiji Iramina",
+    "Boonserm Kaewkamnerdpong"
+   ],
+   "year": 2025,
+   "venue": "Data 10, 131",
+   "doi": "10.3390/data10080131",
+   "kind": "data-descriptor",
+   "association": "confirmed",
+   "linked_by": "the release record names it",
+   "article_licence": "CC BY 4.0 (Crossref)"
+  }
  }
 }
