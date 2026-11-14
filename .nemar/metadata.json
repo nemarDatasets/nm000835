@@ -1,9 +1,9 @@
 {
   "version": "2.0",
   "pipeline_stage": "validated",
-  "title": "Simultaneous EEG-fNIRS during implicit learning tasks (Chaiyanan et al. 2025)",
-  "description": "Simultaneous EEG and functional near-infrared spectroscopy (fNIRS) recordings from 30 participants aged 21-29 performing cognitive question-and-answer tasks designed to induce implicit learning. The dataset supports study of the relationship between implicit learning events and neurological signal characteristics. fNIRS data were recorded with a Hitachi ETG-7100 system and are provided as BIDS-NIRS (SNIRF) files with HbO/HbR channels and event markers, alongside the EEG recordings of the same release.",
-  "methods_description": "Hemodynamic activity was measured with a Hitachi ETG-7100 optical topography system at 10 Hz (wavelengths 695 and 830 nm, 24 channels per probe, two probes) while participants answered questions in an implicit learning task. Hemoglobin values are in mM*mm. Event markers denote question onset and answer given. EEG was recorded simultaneously.",
+  "title": "fNIRS and EEG during implicit learning in a serial reaction time task in healthy adults (Chaiyanan et al. 2025)",
+  "description": "Simultaneous EEG and functional near-infrared spectroscopy (fNIRS) recordings from 30 healthy adults aged 21-29 performing cognitive tasks designed to induce implicit learning in a serial reaction time paradigm. The dataset was collected to examine the relationship between implicit learning events and the characteristics of neural signals. Hemoglobin concentration changes (HbO/HbR) were recorded with a Hitachi ETG-7100 at 10 Hz and are provided in BIDS-NIRS (SNIRF) format with event markers for question and answer onsets.",
+  "methods_description": "Hemodynamic activity was measured with a Hitachi ETG-7100 optical topography system (wavelengths 695 and 830 nm, 10 Hz sampling, two probes with 24 channels each) alongside EEG while participants performed a question-and-answer cognitive task for implicit learning. Hemoglobin values are in mM·mm and event markers denote question and answer onsets.",
   "license": "CC-BY-4.0",
   "dataset_type": "raw",
   "authors": {
@@ -50,20 +50,18 @@
       "term": "implicit learning"
     },
     {
-      "term": "cognitive tasks"
+      "term": "serial reaction time task"
     },
     {
-      "term": "hemodynamic activity"
+      "term": "hemoglobin concentration"
+    },
+    {
+      "term": "cognitive tasks"
     },
     {
       "term": "Learning",
       "subject_scheme": "MeSH",
       "value_uri": "http://id.nlm.nih.gov/mesh/D007858"
-    },
-    {
-      "term": "Spectroscopy, Near-Infrared",
-      "subject_scheme": "MeSH",
-      "value_uri": "http://id.nlm.nih.gov/mesh/D019265"
     }
   ],
   "related_identifiers": [
@@ -86,6 +84,11 @@
       "identifier": "https://nemar.org/dataset/nm000835",
       "identifier_type": "URL",
       "relation_type": "IsDescribedBy"
+    }
+  ],
+  "funding_references": [
+    {
+      "funder_name": "Faculty of Engineering, King Mongkut's University of Technology Thonburi"
     }
   ],
   "resource_type_general": "Dataset",
@@ -111,10 +114,5 @@
     ".txt",
     ".xlsx"
   ],
-  "funding_references": [
-    {
-      "funder_name": "Faculty of Engineering, King Mongkut's University of Technology Thonburi"
-    }
-  ],
-  "source_hash": "bf91ac1f6ff5077b4d66ca2e195a5c870c20a17064a10230717e71663c8d463e"
+  "source_hash": "9773dd2351f8cfb67c54bf6d1f59ca90ddfb1570d5de9bf8af6788c4242cc03f"
 }
