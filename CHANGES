@@ -1,3 +1,6 @@
+1.0.10
+  - Removed the outdated README note saying that original files are not included under sourcedata/; signal data were not changed
+
 1.0.9
   - Name changed to "fNIRS and EEG during implicit learning in a serial reaction time task in healthy adults (Chaiyanan et al. 2025)" (was "Simultaneous EEG-fNIRS during implicit learning tasks (Chaiyanan et al. 2025)")
   - Paper match: the Data 2025 data descriptor (Chaiyanan et al. 2025) is confirmed as the paper describing this dataset, as named by the release record; README paper section and code/paper_match updated; no data changed.
