@@ -2,8 +2,8 @@
   "version": "2.0",
   "pipeline_stage": "validated",
   "title": "fNIRS and EEG during implicit learning in a serial reaction time task in healthy adults (Chaiyanan et al. 2025)",
-  "description": "Simultaneous EEG and functional near-infrared spectroscopy (fNIRS) recordings from 30 healthy adults aged 21-29 performing cognitive tasks designed to induce implicit learning in a serial reaction time paradigm. The dataset was collected to examine the relationship between implicit learning events and the characteristics of neural signals. Hemoglobin concentration changes (HbO/HbR) were recorded with a Hitachi ETG-7100 at 10 Hz and are provided in BIDS-NIRS (SNIRF) format with event markers for question and answer onsets.",
-  "methods_description": "Hemodynamic activity was measured with a Hitachi ETG-7100 optical topography system (wavelengths 695 and 830 nm, 10 Hz sampling, two probes with 24 channels each) alongside EEG while participants performed a question-and-answer cognitive task for implicit learning. Hemoglobin values are in mM·mm and event markers denote question and answer onsets.",
+  "description": "Simultaneous EEG and functional near-infrared spectroscopy (fNIRS) recordings from healthy adults performing a serial reaction time task that induces implicit learning. The dataset supports study of the relationship between implicit learning events and neurophysiological signal characteristics. fNIRS data were acquired with a Hitachi ETG-7100 system and are provided in BIDS-NIRS (SNIRF) format with accompanying EEG recordings.",
+  "methods_description": "Hemodynamic activity was measured with a Hitachi ETG-7100 optical topography system (wavelengths 695 and 830 nm, 10 Hz sampling, 24 channels per probe, two probes) simultaneously with EEG while participants performed a question-and-answer cognitive task for implicit learning. Hemoglobin (HbO/HbR) data are in mM*mm and were converted to SNIRF without filtering or resampling.",
   "license": "CC-BY-4.0",
   "dataset_type": "raw",
   "authors": {
@@ -53,15 +53,10 @@
       "term": "serial reaction time task"
     },
     {
-      "term": "hemoglobin concentration"
+      "term": "hemoglobin"
     },
     {
       "term": "cognitive tasks"
-    },
-    {
-      "term": "Learning",
-      "subject_scheme": "MeSH",
-      "value_uri": "http://id.nlm.nih.gov/mesh/D007858"
     }
   ],
   "related_identifiers": [
@@ -114,5 +109,5 @@
     ".txt",
     ".xlsx"
   ],
-  "source_hash": "9773dd2351f8cfb67c54bf6d1f59ca90ddfb1570d5de9bf8af6788c4242cc03f"
+  "source_hash": "f50b38fbb3809e49715fdf5ac54588f52299c0abe1373c251a7d10c27daceaca"
 }
