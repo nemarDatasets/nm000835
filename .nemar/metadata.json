@@ -2,8 +2,8 @@
   "version": "2.0",
   "pipeline_stage": "validated",
   "title": "fNIRS and EEG during implicit learning in a serial reaction time task in healthy adults (Chaiyanan et al. 2025)",
-  "description": "Simultaneous EEG and functional near-infrared spectroscopy (fNIRS) recordings from healthy adults performing a serial reaction time task that induces implicit learning. The dataset supports study of the relationship between implicit learning events and neurophysiological signal characteristics. fNIRS data were acquired with a Hitachi ETG-7100 system and are provided in BIDS-NIRS (SNIRF) format with accompanying EEG recordings.",
-  "methods_description": "Hemodynamic activity was measured with a Hitachi ETG-7100 optical topography system (wavelengths 695 and 830 nm, 10 Hz sampling, 24 channels per probe, two probes) simultaneously with EEG while participants performed a question-and-answer cognitive task for implicit learning. Hemoglobin (HbO/HbR) data are in mM*mm and were converted to SNIRF without filtering or resampling.",
+  "description": "Simultaneous EEG and functional near-infrared spectroscopy (fNIRS) recordings from 30 healthy adults performing a serial reaction time style cognitive task designed to induce implicit learning. The dataset supports investigation of the relationship between implicit learning events and neurological signal characteristics. fNIRS data were recorded with a Hitachi ETG-7100 system and converted to BIDS-NIRS (SNIRF), with EEG recordings added in this copy.",
+  "methods_description": "Hemodynamic activity was measured with a Hitachi ETG-7100 optical topography system (10 Hz sampling, wavelengths 695 and 830 nm, 24 channels per probe, two probes) simultaneously with EEG during an implicit learning task. Hemoglobin values (HbO/HbR) are reported in mM*mm and event markers denote questions and answers.",
   "license": "CC-BY-4.0",
   "dataset_type": "raw",
   "authors": {
@@ -53,10 +53,15 @@
       "term": "serial reaction time task"
     },
     {
+      "term": "cognitive task"
+    },
+    {
       "term": "hemoglobin"
     },
     {
-      "term": "cognitive tasks"
+      "term": "Learning",
+      "subject_scheme": "MeSH",
+      "value_uri": "http://id.nlm.nih.gov/mesh/D007858"
     }
   ],
   "related_identifiers": [
@@ -109,5 +114,5 @@
     ".txt",
     ".xlsx"
   ],
-  "source_hash": "f50b38fbb3809e49715fdf5ac54588f52299c0abe1373c251a7d10c27daceaca"
+  "source_hash": "2e649326071133bf1c2afa9411fd5aa2a06b1ccc09561eda617f40d5ef2cb800"
 }
