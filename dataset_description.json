@@ -1,5 +1,5 @@
 {
-  "Name": "fNIRS and EEG during implicit learning in a serial reaction time task in healthy adults (Chaiyanan et al. 2025)",
+  "Name": "Simultaneous EEG-fNIRS Data on Learning Capability via Implicit Learning Induced by Cognitive Tasks",
   "BIDSVersion": "1.10.0",
   "DatasetType": "raw",
   "License": "CC-BY-4.0",
@@ -39,5 +39,8 @@
   "Funding": [
     "Faculty of Engineering, King Mongkut's University of Technology Thonburi"
   ],
-  "Version": "1.0.13"
+  "Version": "1.0.13",
+  "EthicsApprovals": [
+    "Experimental Ethics Committee of the Faculty of Information Science and Electrical Engineering, Kyushu University (ISEE H26-3)"
+  ]
 }
