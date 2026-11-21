@@ -2,8 +2,8 @@
   "version": "2.0",
   "pipeline_stage": "validated",
   "title": "fNIRS and EEG during implicit learning in a serial reaction time task in healthy adults (Chaiyanan et al. 2025)",
-  "description": "Simultaneous EEG and functional near-infrared spectroscopy (fNIRS) recordings from healthy adults performing a serial reaction time task designed to induce implicit learning. The dataset supports study of the relationship between implicit learning events and neurophysiological signal characteristics. This NEMAR copy converts the Hitachi ETG-7100 hemoglobin data (HbO/HbR) to BIDS-NIRS (SNIRF) and adds the EEG recordings of the same public release.",
-  "methods_description": "Hemodynamic activity was recorded with a Hitachi ETG-7100 optical topography system (10 Hz sampling, wavelengths 695 and 830 nm, 24 channels per probe, two probes) simultaneously with EEG during a question-and-answer implicit learning task. Hemoglobin values are in mM*mm and were converted to SNIRF without filtering or resampling.",
+  "description": "Simultaneous EEG and fNIRS recordings from 30 healthy adults (ages 21-29) performing a serial reaction time task designed to induce implicit learning. The dataset supports study of how implicit learning events relate to neural signal characteristics, using Hitachi ETG-7100 hemoglobin measurements (HbO/HbR) at 10 Hz. This NEMAR copy is converted to BIDS-NIRS (SNIRF) and complemented with the EEG recordings from the original release.",
+  "methods_description": "Hemodynamic activity was recorded with a Hitachi ETG-7100 optical topography system (695 and 830 nm wavelengths, 10 Hz sampling, 24 channels per probe, two probes) alongside EEG during a question-and-answer implicit learning task. Hemoglobin values are in mM*mm and event marks code questions and answers.",
   "license": "CC-BY-4.0",
   "dataset_type": "raw",
   "authors": {
@@ -56,7 +56,14 @@
       "term": "hemoglobin"
     },
     {
-      "term": "cognitive tasks"
+      "term": "Learning",
+      "subject_scheme": "MeSH",
+      "value_uri": "http://id.nlm.nih.gov/mesh/D007858"
+    },
+    {
+      "term": "Spectroscopy, Near-Infrared",
+      "subject_scheme": "MeSH",
+      "value_uri": "http://id.nlm.nih.gov/mesh/D019265"
     }
   ],
   "related_identifiers": [
@@ -93,7 +100,7 @@
     "nirs"
   ],
   "sizes": [
-    "13.50 GB (434 files)"
+    "21.65 GB (511 files)"
   ],
   "formats": [
     ".ced",
