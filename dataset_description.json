@@ -1,7 +1,7 @@
 {
   "Name": "Simultaneous EEG-fNIRS Data on Learning Capability via Implicit Learning Induced by Cognitive Tasks",
   "BIDSVersion": "1.10.0",
-  "DatasetType": "raw",
+  "DatasetType": "derivative",
   "License": "CC-BY-4.0",
   "Authors": [
     "Kaewkamnerdpong, Boonserm",
@@ -15,6 +15,10 @@
     "https://doi.org/10.3390/data10080131"
   ],
   "GeneratedBy": [
+    {
+      "Name": "Depositor processing (as released)",
+      "Description": "The release holds oxygenated haemoglobin (HbO) and deoxygenated haemoglobin (HbR) concentration changes and no measured light intensities; this copy converts the released values unchanged. Processing not described by the source: neither the repository record nor the files of the release say how these values were produced from the measured intensities. Source format as read by the converter: Hitachi ETG csv exports."
+    },
     {
       "Name": "fnirs_bids converter (ieeg-discovery-agent, scripts/fnirs_bids)",
       "Version": "518b640682",
@@ -39,7 +43,7 @@
   "Funding": [
     "Faculty of Engineering, King Mongkut's University of Technology Thonburi"
   ],
-  "Version": "1.0.13",
+  "Version": "1.0.14",
   "EthicsApprovals": [
     "Experimental Ethics Committee of the Faculty of Information Science and Electrical Engineering, Kyushu University (ISEE H26-3)"
   ]
