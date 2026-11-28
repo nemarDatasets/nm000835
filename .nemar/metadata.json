@@ -2,10 +2,10 @@
   "version": "2.0",
   "pipeline_stage": "validated",
   "title": "Simultaneous EEG-fNIRS Data on Learning Capability via Implicit Learning Induced by Cognitive Tasks",
-  "description": "This dataset contains simultaneous EEG and fNIRS recordings from 30 participants performing cognitive tasks designed to induce implicit learning. It supports investigation of how implicit learning events relate to the characteristics of neurological signals and hemodynamic activity. The fNIRS data were recorded with a Hitachi ETG-7100 system and converted to BIDS-NIRS (SNIRF), with EEG recordings added in a BIDS-compliant form.",
-  "methods_description": "Hemodynamic activity was measured with a Hitachi ETG-7100 optical topography system at 10 Hz, using wavelengths of 695 and 830 nm, with 24 channels per probe across two probes. Oxy- and deoxy-hemoglobin changes were exported in mM*mm. Event marks code questions asked (1) and answers given (2) during the implicit learning task. EEG was recorded simultaneously.",
+  "description": "Simultaneous EEG and fNIRS recordings from 30 participants (aged 21-29) performing cognitive tasks designed to induce implicit learning. The dataset supports study of the relationship between implicit learning events and characteristics of neurological signals. It contains oxygenated and deoxygenated haemoglobin concentration changes (Hitachi ETG-7100) and EEG, converted to BIDS-NIRS/SNIRF from a Mendeley Data release.",
+  "methods_description": "Hemodynamic activity was measured with a Hitachi ETG-7100 optical topography system at 10 Hz, using wavelengths of 695 and 830 nm with 24 channels per probe. EEG was recorded simultaneously. Participants answered questions during an implicit learning task, with event markers for question and answer.",
   "license": "CC-BY-4.0",
-  "dataset_type": "raw",
+  "dataset_type": "derivative",
   "authors": {
     "Kaewkamnerdpong, Boonserm": {
       "orcid": "0000-0001-9204-2504",
@@ -41,10 +41,10 @@
   },
   "keywords": [
     {
-      "term": "EEG"
+      "term": "fNIRS"
     },
     {
-      "term": "fNIRS"
+      "term": "EEG"
     },
     {
       "term": "implicit learning"
@@ -53,7 +53,7 @@
       "term": "cognitive tasks"
     },
     {
-      "term": "hemodynamic activity"
+      "term": "hemoglobin concentration"
     },
     {
       "term": "Learning",
@@ -112,5 +112,5 @@
     ".xlsx",
     ".yml"
   ],
-  "source_hash": "a70b70a21e4cf0456cecabf96e96d7dd89fba031fc1123876380581cd83cc247"
+  "source_hash": "ddfa522f4f8ff4782a1f49d92baacaa90d0b1cfdd98d5196787939f35e4fc49d"
 }
