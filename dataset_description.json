@@ -39,11 +39,11 @@
     }
   ],
   "HowToAcknowledge": "Please cite the original data release and the associated paper (doi:10.3390/data10080131).",
-  "DatasetVersion": "1.0.4",
+  "DatasetVersion": "1.0.16",
   "Funding": [
     "Faculty of Engineering, King Mongkut's University of Technology Thonburi"
   ],
-  "Version": "1.0.15",
+  "Version": "1.0.16",
   "EthicsApprovals": [
     "Experimental Ethics Committee of the Faculty of Information Science and Electrical Engineering, Kyushu University (ISEE H26-3)"
   ]
