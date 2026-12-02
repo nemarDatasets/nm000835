@@ -8,6 +8,11 @@ NEMAR copy of a public fNIRS data release, converted to BIDS-NIRS (BIDS 1.10, SN
 
 The dataset procured by this research was used to systematically identify the relationship between implicit learning events and neurological signals’ characteristics by measuring the participant’s brain state as they performed cognitive tasks experiments. Implicit learning is the ability to learn [...]
 
+
+## Citation and contact
+
+Kaewkamnerdpong, Boonserm, Angsuwatanakul, Thanate, Iramina, Keiji, Chaiyanan, Chayapol. "Simultaneous EEG-fNIRS Data on Learning Capability via Implicit Learning Induced by Cognitive Tasks". https://data.mendeley.com/datasets/tsfs9fhn5y. This deposit is a signal-identical BIDS conversion of that release.
+
 ## Source
 
 - Repository: mendeley (mendeley:tsfs9fhn5y)
@@ -17,6 +22,17 @@ The dataset procured by this research was used to systematically identify the re
 - Publication year: 2026
 - Licence stated by the source: CC-BY-4.0 (https://creativecommons.org/licenses/by/4.0/legalcode)
 - Associated paper: doi:10.3390/data10080131 (Simultaneous EEG-fNIRS Data on Learning Capability via Implicit Learning Induced by Cognitive Tasks) [repository metadata (DOI in repository text)]
+
+
+## Licence and ethics status (2026-12-01)
+
+- Licence recorded for this deposit: CC-BY-4.0. Where the source record states no licence, reuse only under the source record's terms until the authors confirm a licence (not yet confirmed for this deposit).
+- Ethics approvals recorded in dataset_description.json: Experimental Ethics Committee of the Faculty of Information Science and Electrical Engineering, Kyushu University (ISEE H26-3).
+
+
+## At a glance
+
+- 30 participant(s); 39 SNIRF recording(s); task(s): implicitlearning; device (sidecar): Hitachi; sampling 10.0 Hz (conversion is signal-identical; details in Conversion below).
 
 ## Contents of this copy
 
