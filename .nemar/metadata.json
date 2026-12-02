@@ -2,8 +2,8 @@
   "version": "2.0",
   "pipeline_stage": "validated",
   "title": "Simultaneous EEG-fNIRS Data on Learning Capability via Implicit Learning Induced by Cognitive Tasks",
-  "description": "Simultaneous EEG and fNIRS recordings from 30 participants performing cognitive tasks designed to induce implicit learning, collected to study the relationship between implicit learning events and neurological signal characteristics. The fNIRS data (Hitachi ETG-7100, 10 Hz) are oxygenated and deoxygenated haemoglobin concentration changes, released with question/answer event markers. The EEG was recorded at 1000 Hz with a 32-electrode cap. This copy is a BIDS-NIRS conversion of the public Mendeley Data release.",
-  "methods_description": "Hemodynamic activity was measured with a Hitachi ETG-7100 optical topography system (wavelengths 695 and 830 nm, 10 Hz sampling, 24 channels per probe, two probes) simultaneously with 32-channel EEG sampled at 1000 Hz. Participants answered questions during cognitive tasks, with event marks for question onset and answer. The source Hitachi csv exports were converted to SNIRF without filtering or resampling.",
+  "description": "Simultaneous EEG and functional near-infrared spectroscopy (fNIRS) recordings from 30 participants (aged 21-29) performing cognitive tasks designed to induce implicit learning. The dataset supports investigation of the relationship between implicit learning events and neurological signal characteristics. fNIRS data, recorded with a Hitachi ETG-7100 at 10 Hz, are provided as HbO and HbR concentration changes in BIDS-NIRS (SNIRF) format, together with the simultaneous EEG.",
+  "methods_description": "Hemodynamic activity was measured with a Hitachi ETG-7100 optical topography system (wavelengths 695 and 830 nm, 10 Hz sampling) with two probes of 24 channels each, simultaneously with EEG. Participants answered questions in a cognitive task, with markers for question and answer events. Hitachi csv exports were converted to SNIRF without filtering or resampling.",
   "license": "CC-BY-4.0",
   "dataset_type": "derivative",
   "authors": {
@@ -41,10 +41,10 @@
   },
   "keywords": [
     {
-      "term": "fNIRS"
+      "term": "EEG"
     },
     {
-      "term": "EEG"
+      "term": "fNIRS"
     },
     {
       "term": "implicit learning"
@@ -56,7 +56,7 @@
       "term": "hemoglobin concentration"
     },
     {
-      "term": "simultaneous EEG-fNIRS"
+      "term": "multimodal neuroimaging"
     }
   ],
   "related_identifiers": [
@@ -110,5 +110,5 @@
     ".xlsx",
     ".yml"
   ],
-  "source_hash": "566d404000c0592f9e0fae042fd4e8afa4941c5d577d1f7e6f4c69777839d456"
+  "source_hash": "e95818e7e8af785d0d2073cdac19db254800169642eaf7b31f1f2260bdf3eb86"
 }
