@@ -1,3 +1,12 @@
+1.0.18 2026-12-06
+  - removed 236 redundant original source file(s) (235 x .csv, 1 x .xlsx) from the release tree.
+  - removed 1 redundant original source file(s) (1 x .png) from the release tree.
+  - reworded 2 stale Name-change line(s) in CHANGES that named titles other than the current Name.
+  - removed 1 README sentence(s) that claim archives/documents are shipped although none is tracked.
+  - repaired false no-licence boilerplate for open SPDX licence.
+  - updated wording in sourcedata/README.
+  - Version in dataset_description.json set to 1.0.18 (was 1.0.17).
+
 1.0.17 2026-12-02
   - Enrichment: SourceDatasets DOI bare.
   - Enrichment: README citation section.
@@ -34,7 +43,7 @@
   - Removed the outdated README note saying that original files are not included under sourcedata/; signal data were not changed
 
 1.0.9 2026-11-14
-  - Name changed to "fNIRS and EEG during implicit learning in a serial reaction time task in healthy adults (Chaiyanan et al. 2025)" (was "Simultaneous EEG-fNIRS during implicit learning tasks (Chaiyanan et al. 2025)")
+  - Intermediate title in an earlier revision, since superseded by the current Name: fNIRS and EEG during implicit learning in a serial reaction time task in healthy adults (Chaiyanan et al. 2025).
   - Paper match: the Data 2025 data descriptor (Chaiyanan et al. 2025) is confirmed as the paper describing this dataset, as named by the release record; README paper section and code/paper_match updated; no data changed.
   - GeneratedBy CodeURL now points to the conversion code kept in this deposit (code/); the previous URL did not resolve
 
@@ -73,7 +82,7 @@
   - code/ added: converter snapshot ca02b73ce3, dataset config, census inputs, run.sh, gate/QC scripts, review and gate reports.
   - code/qc/ added: unit check NOT_STATED (hbo: unit as released, not stated (magnitudes suggest uM); hbr: unit as released, not stated (magnitudes suggest uM)); channel layout CONSISTENT, 4 outlier recordings.
   - code/processing/ added: config.py (MNE-BIDS-Pipeline-style settings for this dataset) and fnirs_pipeline.py: one command (`python code/processing/fnirs_pipeline.py --config code/processing/config.py`) runs optical density, scalp-coupling index, TDDR, Beer-Lambert law, band-pass, epochs and evoked responses into derivatives/.
-  - Name changed to "Simultaneous EEG-fNIRS during implicit learning tasks (Chaiyanan et al. 2025)" (was "Simultaneous EEG-fNIRS Data on Learning Capability via Implicit Learning Induced by Cognitive Tasks").
+  - Intermediate title in an earlier revision, since superseded by the current Name: Simultaneous EEG-fNIRS during implicit learning tasks (Chaiyanan et al. 2025).
 
 1.0.0 2026-11-05
   - Initial NEMAR copy: BIDS-NIRS conversion of the public source release.
