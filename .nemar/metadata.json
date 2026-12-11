@@ -2,8 +2,8 @@
   "version": "2.0",
   "pipeline_stage": "validated",
   "title": "Simultaneous EEG-fNIRS Data on Learning Capability via Implicit Learning Induced by Cognitive Tasks",
-  "description": "Simultaneous EEG and functional near-infrared spectroscopy (fNIRS) recordings from 30 participants performing cognitive tasks designed to induce implicit learning. The data were collected to investigate the relationship between implicit learning events and characteristics of neurological and hemodynamic signals. The fNIRS data (HbO and HbR concentration changes, Hitachi ETG-7100, 10 Hz) are provided in BIDS-NIRS/SNIRF format together with the simultaneous EEG recordings.",
-  "methods_description": "Hemodynamic activity was measured with a Hitachi ETG-7100 optical topography system (wavelengths 695 and 830 nm, 10 Hz sampling) simultaneously with EEG while participants answered questions in an implicit learning task. Event marks denote question presentation and answer.",
+  "description": "Simultaneous EEG and functional near-infrared spectroscopy (fNIRS) recordings from 30 participants performing cognitive tasks designed to induce implicit learning. The data relate neurological signal characteristics to implicit learning events. fNIRS was recorded with a Hitachi ETG-7100 system at 10 Hz, and the release contains HbO and HbR concentration changes converted to BIDS-NIRS (SNIRF) alongside the EEG recordings.",
+  "methods_description": "Hemodynamic activity was measured with a Hitachi ETG-7100 optical topography system (wavelengths 695 and 830 nm, 10 Hz sampling) simultaneously with EEG while participants performed question-and-answer cognitive tasks. Hitachi ETG csv exports of HbO and HbR were converted unchanged to SNIRF, with event markers for questions and answers.",
   "license": "CC-BY-4.0",
   "dataset_type": "derivative",
   "authors": {
@@ -50,15 +50,20 @@
       "term": "implicit learning"
     },
     {
-      "term": "cognitive tasks"
-    },
-    {
-      "term": "hemodynamics"
-    },
-    {
       "term": "Learning",
       "subject_scheme": "MeSH",
       "value_uri": "http://id.nlm.nih.gov/mesh/D007858"
+    },
+    {
+      "term": "Cognition",
+      "subject_scheme": "MeSH",
+      "value_uri": "http://id.nlm.nih.gov/mesh/D003071"
+    },
+    {
+      "term": "hemoglobin concentration"
+    },
+    {
+      "term": "simultaneous EEG-fNIRS"
     }
   ],
   "related_identifiers": [
@@ -100,6 +105,7 @@
   "formats": [
     ".ced",
     ".edf",
+    ".html",
     ".json",
     ".md",
     ".py",
@@ -109,5 +115,5 @@
     ".txt",
     ".yml"
   ],
-  "source_hash": "2aca580c507a7f1e58291af866865ab00cebde3710b0289d75701a19b4450a69"
+  "source_hash": "f104b0ba40b03dfddb166baaf4932fde5d31aea37900d7c05066284e6eec0af6"
 }
