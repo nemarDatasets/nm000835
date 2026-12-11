@@ -35,7 +35,8 @@
   "SourceDatasets": [
     {
       "DOI": "10.17632/tsfs9fhn5y",
-      "URL": "https://data.mendeley.com/datasets/tsfs9fhn5y"
+      "URL": "https://data.mendeley.com/datasets/tsfs9fhn5y",
+      "Version": "1"
     }
   ],
   "HowToAcknowledge": "Please cite the original data release and the associated paper (doi:10.3390/data10080131).",
