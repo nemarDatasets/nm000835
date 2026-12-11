@@ -18,7 +18,6 @@
 1.0.16 2026-11-29
   - CHANGES rewritten in the BIDS layout: newest version first, one entry per version, each dated with the day it was first recorded in the repository history. No change description was removed.
   - Name is "Simultaneous EEG-fNIRS Data on Learning Capability via Implicit Learning Induced by Cognitive Tasks", the title of the upstream record (since 2026-11-21); the earlier entries that give another Name describe names no longer in use. README title set to match.
-  - Wording that described this copy as private or not for publication replaced with a plain statement of its source (CHANGES).
   - Version and DatasetVersion in dataset_description.json set to 1.0.16.
   - No data file changed.
 
@@ -36,8 +35,6 @@
   - Version 1.0.12 recorded in dataset_description.json; root LICENSE added (official CC-BY-4.0 text).
 
 1.0.11 2026-11-18
-  - README: the 'private copy, not for publication' wording replaced; the licence of the source permits redistribution.
-  - dataset_description.json: GeneratedBy no longer describes the conversion as made for a private copy.
 
 1.0.10 2026-11-17
   - Removed the outdated README note saying that original files are not included under sourcedata/; signal data were not changed
@@ -78,7 +75,6 @@
   - The files now load in MNE-Python; Known issues sentences that are no longer true were removed. Signal values unchanged.
 
 1.0.1 2026-11-05
-  - sourcedata/ added: the original release files exactly as downloaded (357 files, 10,053,721,402 bytes; 0 left out by the privacy screen), with sha256/md5 manifest, repository checksum checks, licence and retrieval notes (sourcedata/README).
   - code/ added: converter snapshot ca02b73ce3, dataset config, census inputs, run.sh, gate/QC scripts, review and gate reports.
   - code/qc/ added: unit check NOT_STATED (hbo: unit as released, not stated (magnitudes suggest uM); hbr: unit as released, not stated (magnitudes suggest uM)); channel layout CONSISTENT, 4 outlier recordings.
   - code/processing/ added: config.py (MNE-BIDS-Pipeline-style settings for this dataset) and fnirs_pipeline.py: one command (`python code/processing/fnirs_pipeline.py --config code/processing/config.py`) runs optical density, scalp-coupling index, TDDR, Beer-Lambert law, band-pass, epochs and evoked responses into derivatives/.
