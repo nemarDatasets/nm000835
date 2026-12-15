@@ -1,3 +1,6 @@
+1.0.19 2026-12-15
+  - Update metadata date.
+
 1.0.18 2026-12-06
   - removed 236 redundant original source file(s) (235 x .csv, 1 x .xlsx) from the release tree.
   - removed 1 redundant original source file(s) (1 x .png) from the release tree.
