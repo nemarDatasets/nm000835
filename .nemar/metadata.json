@@ -2,8 +2,8 @@
   "version": "2.0",
   "pipeline_stage": "validated",
   "title": "Simultaneous EEG-fNIRS Data on Learning Capability via Implicit Learning Induced by Cognitive Tasks",
-  "description": "Simultaneous EEG and functional near-infrared spectroscopy (fNIRS) recordings from 30 participants performing cognitive tasks designed to induce implicit learning. The data relate neurological signal characteristics to implicit learning events. fNIRS was recorded with a Hitachi ETG-7100 system at 10 Hz, and the release contains HbO and HbR concentration changes converted to BIDS-NIRS (SNIRF) alongside the EEG recordings.",
-  "methods_description": "Hemodynamic activity was measured with a Hitachi ETG-7100 optical topography system (wavelengths 695 and 830 nm, 10 Hz sampling) simultaneously with EEG while participants performed question-and-answer cognitive tasks. Hitachi ETG csv exports of HbO and HbR were converted unchanged to SNIRF, with event markers for questions and answers.",
+  "description": "Simultaneous EEG and functional near-infrared spectroscopy (fNIRS) recordings from 30 participants performing cognitive tasks designed to induce implicit learning. The data were collected to study the relationship between implicit learning events and the characteristics of neurological signals. The fNIRS data are oxygenated and deoxygenated haemoglobin concentration changes recorded with a Hitachi ETG-7100 at 10 Hz. This copy is a BIDS-NIRS (SNIRF) conversion of the public Mendeley Data release, with the simultaneous EEG added.",
+  "methods_description": "Hemodynamic activity was measured with a Hitachi ETG-7100 optical topography system (wavelengths 695 and 830 nm, 10 Hz sampling, two 24-channel probes) simultaneously with EEG. Participants answered questions during cognitive tasks, and event marks record when each question was asked and answered. The Hitachi csv exports were converted to SNIRF without filtering or resampling.",
   "license": "CC-BY-4.0",
   "dataset_type": "derivative",
   "authors": {
@@ -41,10 +41,10 @@
   },
   "keywords": [
     {
-      "term": "EEG"
+      "term": "fNIRS"
     },
     {
-      "term": "fNIRS"
+      "term": "EEG"
     },
     {
       "term": "implicit learning"
@@ -115,5 +115,5 @@
     ".txt",
     ".yml"
   ],
-  "source_hash": "f104b0ba40b03dfddb166baaf4932fde5d31aea37900d7c05066284e6eec0af6"
+  "source_hash": "9c820c78ef1039d631a482da5edac6d373db54f461b1839f283aabde0c44626d"
 }
