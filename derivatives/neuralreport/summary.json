@@ -1,7 +1,7 @@
 {
   "qc_passed": true,
-  "generated_at": "2026-12-11T20:47:20+00:00",
-  "dataset_id": "s05_nm000835",
+  "generated_at": "2026-12-16T03:42:01+00:00",
+  "dataset_id": "nm000835",
   "dataset_title": "Simultaneous EEG-fNIRS Data on Learning Capability via Implicit Learning Induced by Cognitive Tasks",
   "modality": "eeg",
   "wrapper_class": "NemarBidsEeg",
@@ -206,7 +206,7 @@
       "study": "NemarBidsEeg",
       "task": "Other",
       "device": "EEG",
-      "report": "nemarbidseeg/nemarbidseeg_light_20261211T204715Z_validation.html",
+      "report": "nemarbidseeg/nemarbidseeg_light_20261216T034150Z_validation.html",
       "snapshot_key": "nemarbidseeg_light",
       "figures": {},
       "primary": null,
@@ -224,30 +224,30 @@
       ],
       "branches": [],
       "owned": {},
-      "cache_root": "39547b943acdcdca",
+      "cache_root": "e92c1de5b6b5f490",
       "complete": true
     },
-    "generated_at": "2026-12-11T20:47:15+00:00",
-    "invocation_id": "2fd6e3ed21da44f9b49e0daf3d69245e",
+    "generated_at": "2026-12-16T03:41:50+00:00",
+    "invocation_id": "a83fdf724aae4ccebdb7a4d843f98e77",
     "effective_query": "subject_index < 3",
     "projection": null,
     "timings": {
       "schema": 0,
       "extractors": {},
       "sections": {
-        "verdict": 0.0002630650997161865,
-        "overview": 0.0007098764181137085,
-        "data_volume": 0.0029483437538146973,
-        "study_overview": 0.2722932696342468,
-        "sensor3d": 0.00014473497867584229,
-        "events": 0.009449541568756104,
-        "evoked": 3.4868717193603516e-06,
-        "decoding": 1.7434358596801758e-06,
-        "drop_grid": 2.3096799850463867e-06,
-        "encoding": 2.1904706954956055e-06,
-        "connectivity": 1.1920928955078125e-06,
-        "config": 0.004679396748542786,
-        "runtime": 0.00012074410915374756
+        "verdict": 0.0004719085991382599,
+        "overview": 0.0012721307575702667,
+        "data_volume": 0.004757922142744064,
+        "study_overview": 0.8443420045077801,
+        "sensor3d": 0.0001787859946489334,
+        "events": 0.010470671579241753,
+        "evoked": 4.2244791984558105e-06,
+        "decoding": 2.4493783712387085e-06,
+        "drop_grid": 3.1422823667526245e-06,
+        "encoding": 3.119930624961853e-06,
+        "connectivity": 1.5739351511001587e-06,
+        "config": 0.005899613723158836,
+        "runtime": 0.00016386434435844421
       },
       "slurm_jobs": {},
       "slurm_queue": {},
@@ -255,7 +255,7 @@
       "extractor_prepare": {},
       "cluster": null,
       "mode": "cached",
-      "recorded_at": "2026-12-11T20:47:15+00:00",
+      "recorded_at": "2026-12-16T03:41:50+00:00",
       "context": {
         "study": "NemarBidsEeg",
         "task": null,
@@ -263,19 +263,19 @@
         "cluster": "inline",
         "analysis": "5f387754030153f9cb2b7c9d1006b03382c56036525643bbcb6f3782f405785e"
       },
-      "total_s": 0.7593152821063995,
-      "accounted_s": 0.595649927854538,
-      "overhead_s": 0.16366535425186157,
+      "total_s": 1.3415366988629103,
+      "accounted_s": 1.1953439470380545,
+      "overhead_s": 0.1461927518248558,
       "phases": {
-        "events loading (Study.run)": 0.23588287830352783,
-        "events url map": 0.013791903853416443,
-        "figures build": 0.0007924139499664307,
-        "verdict": 0.00023058056831359863,
-        "report + figures": 0.34495215117931366
+        "events loading (Study.run)": 0.2656999807804823,
+        "events url map": 0.022672876715660095,
+        "figures build": 0.0011071506887674332,
+        "verdict": 0.00038389116525650024,
+        "report + figures": 0.9054800476878881
       },
       "steps": {}
     },
-    "single_file_report": "nemarbidseeg/nemarbidseeg_light_20261211T204715Z_validation.single.html"
+    "single_file_report": "nemarbidseeg/nemarbidseeg_light_20261216T034150Z_validation.single.html"
   },
   "failures": []
 }
