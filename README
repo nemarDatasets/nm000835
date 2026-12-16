@@ -11,7 +11,7 @@ The dataset procured by this research was used to systematically identify the re
 
 ## Citation and contact
 
-Kaewkamnerdpong, Boonserm, Angsuwatanakul, Thanate, Iramina, Keiji, Chaiyanan, Chayapol. "Simultaneous EEG-fNIRS Data on Learning Capability via Implicit Learning Induced by Cognitive Tasks". https://data.mendeley.com/datasets/tsfs9fhn5y. This deposit is a signal-identical BIDS conversion of that release.
+Kaewkamnerdpong, Boonserm, Angsuwatanakul, Thanate, Iramina, Keiji, Chaiyanan, Chayapol. "Simultaneous EEG-fNIRS Data on Learning Capability via Implicit Learning Induced by Cognitive Tasks". https://data.mendeley.com/datasets/tsfs9fhn5y. This deposit is a converted from upstream recordings BIDS conversion of that release.
 
 ## Source
 
@@ -32,7 +32,7 @@ Kaewkamnerdpong, Boonserm, Angsuwatanakul, Thanate, Iramina, Keiji, Chaiyanan, C
 
 ## At a glance
 
-- 30 participant(s); 39 SNIRF recording(s); task(s): implicitlearning; device (sidecar): Hitachi; sampling 10.0 Hz (conversion is signal-identical; details in Conversion below).
+- 30 participant(s); 39 SNIRF recording(s); task(s): implicitlearning; device (sidecar): Hitachi; sampling 10.0 Hz (conversion is converted from upstream recordings; details in Conversion below).
 
 ## Contents of this copy
 
