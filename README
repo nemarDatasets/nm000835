@@ -128,8 +128,7 @@ The original upstream files that the BIDS conversion was made from (1 x .png) ar
 
 ## Directory layout
 
-- `dataset_description.json`, `README`, `CHANGES`, `LICENSE`, `participants.tsv`, `participants.json`: BIDS root metadata and official CC-BY-4.0 license text.
-- `sub-01/` .. `sub-30/nirs/` and `sub-01/` .. `sub-30/eeg/`: 39 `*_nirs.snirf` and 39 `*_eeg.edf` recordings with BIDS sidecars.
-- `sourcedata/`: 126 retained source and provenance files (`sourcedata/README`, `sourcedata/LICENCE-source.txt`, `sourcedata/subject_map.tsv`, `sourcedata/paper/`, and `sourcedata/mendeley_tsfs9fhn5y/` with `119` retained upstream `.edf`/`.txt` files plus `MANIFEST.tsv` and `EXCLUDED.tsv`).
-- `code/`: BIDS conversion, processing, and quality-check scripts.
-- `derivatives/neuralreport/`: automated signal-quality summary.
+- `dataset_description.json`, `README`, `CHANGES`, `LICENSE`, `participants.tsv`, `participants.json`, `task-implicitlearning_events.json`: BIDS root metadata, task event sidecars, and official `CC-BY-4.0` license text.
+- `sub-01/` .. `sub-30/nirs/` and `sub-01/` .. `sub-30/eeg/` (`30` participant folders): `39` `*_nirs.snirf` (`96` channels at `10` Hz) and `39` `*_eeg.edf` (`37` channels at `1000` Hz) recordings and BIDS sidecars.
+- `sourcedata/`: retained upstream provenance and manifest text files (see `sourcedata/README`).
+- `code/`: BIDS conversion and curation scripts.

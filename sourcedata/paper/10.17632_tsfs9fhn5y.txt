@@ -1,7 +1,7 @@
 # Plain text of the repository record: Kaewkamnerdpong, Boonserm (first author) (2026). Simultaneous EEG-fNIRS Data on Learning Capability via Implicit Learning Induced by Cognitive Tasks. https://doi.org/10.17632/tsfs9fhn5y
 # Source of this copy: https://api.datacite.org/dois/10.17632%2Ftsfs9fhn5y (version n/a), retrieved 2026-11-08T15:29:05Z; source sha256 86a99ac43486c890179ed6e8e4edbe82ed8c749242ed6609d589eec157cc1360.
 # Licence of this copy: CC-BY (https://creativecommons.org/licenses/by/4.0/); redistribution allowed.
-# Converted to plain text by the facts lane (html). Spans that the privacy screen of this deposit flags (dates, e-mail addresses, phone numbers, identifier labels, pseudonymised codes) are replaced by "[screened]"; the text is otherwise as extracted.
+# Converted to plain text during BIDS curation (html). Spans that the privacy screen of this deposit flags (dates, e-mail addresses, phone numbers, identifier labels, pseudonymised codes) are replaced by "[screened]"; the text is otherwise as extracted.
 
 ## record
 

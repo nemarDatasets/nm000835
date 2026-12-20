@@ -2,5 +2,5 @@ Repository record: Simultaneous EEG-fNIRS Data on Learning Capability via Implic
 DOI: https://doi.org/10.17632/tsfs9fhn5y
 Journal / year: n/a 2026
 File: 10.17632_tsfs9fhn5y.txt: plain text of the copy at https://api.datacite.org/dois/10.17632%2Ftsfs9fhn5y (n/a); spans flagged by the privacy screen replaced by "[screened]".
-Text licence: CC-BY (https://creativecommons.org/licenses/by/4.0/); redistribution allowed. Source of the licence statement: text/nm000835.meta.json (licence_of_this_copy); text record text/nm000835.txt; retrieved 2026-11-08T15:29:05Z.
+Text licence: CC-BY (https://creativecommons.org/licenses/by/4.0/); redistribution allowed. Source of the licence statement: upstream DataCite/repository metadata record.txt; retrieved 2026-11-08T15:29:05Z.
 Please cite the repository record; the licence terms above apply to these files.
