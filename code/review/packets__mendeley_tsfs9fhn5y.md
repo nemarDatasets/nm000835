@@ -1,9 +1,9 @@
 # Review packet: mendeley_tsfs9fhn5y
 
 - cid: mendeley:tsfs9fhn5y | family: table | census format: generic:csv | device: unknown | licence: CC-BY-4.0 | census hours 16.83 | census participants 21
-- BIDS tree: /voyager/ceph/groups/sdp190/bpinto/fnirs-bids-20261104/work/mendeley_tsfs9fhn5y/bids
-- converter snapshot: /voyager/ceph/groups/sdp190/bpinto/fnirs-bids-20261104/code/ca02b73ce3/scripts/fnirs_bids (commit ca02b73ce3)
-- dataset config: /voyager/ceph/groups/sdp190/bpinto/fnirs-bids-20261104/code/ca02b73ce3/scripts/fnirs_bids/configs/mendeley_tsfs9fhn5y.json
+- BIDS tree: <PATH_TO_DATA>
+- converter snapshot: <PATH_TO_DATA> (commit ca02b73ce3)
+- dataset config: <PATH_TO_DATA>
 
 ## Gate report
 ```json
@@ -111,7 +111,7 @@
   ],
   "GeneratedBy": [
     {
-      "Name": "fnirs_bids converter (ieeg-discovery-agent, scripts/fnirs_bids)",
+      "Name": "fnirs_bids",
       "Version": "ca02b73ce3",
       "CodeURL": "https://github.com/bruAristimunha/ieeg-discovery-agent/tree/fnirs-bids/scripts/fnirs_bids",
       "Description": "Conversion of the public release to BIDS-NIRS for a private NEMAR copy"

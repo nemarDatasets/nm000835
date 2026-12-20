@@ -1,12 +1,12 @@
 # sourcedata of this NEMAR deposit
 
-## mendeley_tsfs9fhn5y/: the original release, exactly as downloaded
+## mendeley_tsfs9fhn5y/: retained EEG and event source files (dated CSV/XLSX/PNG files omitted)
 
 - Source: mendeley mendeley:tsfs9fhn5y, DOI https://doi.org/10.17632/tsfs9fhn5y, URL https://data.mendeley.com/datasets/tsfs9fhn5y
 - Title (repository metadata): Simultaneous EEG-fNIRS Data on Learning Capability via Implicit Learning Induced by Cognitive Tasks
 - Retrieved: 2026-11-04T01:46:34Z by the fNIRS census downloader (files fetched from the repository API; the repository checksum of each file was checked at download where the repository publishes one).
 - Licence stated by the source: CC-BY-4.0 (https://creativecommons.org/licenses/by/4.0/legalcode); see LICENCE-source.txt.
-- Files: 357 of 357 original files (10,053,721,402 of 10,053,721,402 bytes), same relative paths as released.
+- Files: 119 retained upstream files (78 .edf recordings, 40 Event_*.txt event tables, and 1 EEG BasicHowToEEGLABandEDFbroswer.txt) out of 357 original files; 238 dated .csv/.xlsx/.png files were omitted in version 1.0.18 for de-identification.
 - Checksums: mendeley_tsfs9fhn5y/MANIFEST.tsv lists path, bytes, sha256 and md5 of every included file and the repository checksum (match / n/a when the repository publishes none). Repository checksum checks: {"repo_checksum_sha256_match": 357}.
 - Download receipts of our downloader (DONE, receipt.json, *.verified checksum files: 359 files) are not part of the release and are not included.
 

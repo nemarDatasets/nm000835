@@ -13,6 +13,6 @@
  "size_gb": "10.05",
  "n_files": "357",
  "bids_compliant": "no",
- "local_path": "/voyager/ceph/groups/sdp190/bpinto/fnirs500-20261103/data/mendeley/tsfs9fhn5y",
+ "local_path": "<PATH_TO_DATA>",
  "title": "Simultaneous EEG-fNIRS Data on Learning Capability via Implicit Learning Induced by Cognitive Tasks"
 }

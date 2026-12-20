@@ -14,7 +14,7 @@ CODE_URL = 'https://github.com/eegdash/ieeg-discovery-agent/tree/fnirs-modal-110
 
 def generated_by(commit: str, modalities) -> dict:
     return {
-        'Name': 'fnirs_modal modality complement (ieeg-discovery-agent, scripts/fnirs_modal)',
+        'Name': 'fnirs_modal',
         'Version': commit[:10],
         'CodeURL': CODE_URL,
         'Description': ('Adds the ' + ', '.join(modalities) + ' recordings of the same public release to this private '

@@ -95,7 +95,7 @@ Acquisition facts that the recording files do not state, with where each value c
 
 ## Source data, code and quality checks (version 1.0.3)
 
-- sourcedata/mendeley_tsfs9fhn5y/: the original release files exactly as downloaded (see sourcedata/README for origin, retrieval date, checksums, licence and the files left out by the privacy screen).
+- sourcedata/mendeley_tsfs9fhn5y/: the 119 retained upstream EEG (.edf), event (Event_*.txt), and note (.txt) files plus MANIFEST.tsv and EXCLUDED.tsv (126 total files under sourcedata/ including sourcedata/README, sourcedata/LICENCE-source.txt, sourcedata/subject_map.tsv, sourcedata/paper/10.17632_tsfs9fhn5y.txt, and sourcedata/paper/LICENSE.txt; 238 dated .csv/.xlsx/.png files were omitted in version 1.0.18) (see sourcedata/README for origin, retrieval date, checksums, licence and the files left out by the privacy screen).
 - code/: the conversion code and inputs used for this copy, run.sh to reproduce it from sourcedata/, review and gate reports.
 - code/processing/: one-command fNIRS processing (`python code/processing/fnirs_pipeline.py --config code/processing/config.py`), see code/processing/README.
 - code/qc/: unit check FLAG (hbo: declared unit implies median SD 458 uM (outside 0.005-50.0 uM); magnitudes fit uM (scaling factor ~1e+3); declared unit implies median SD 693 uM (outside 0.005-50.0 uM); magnitudes fit uM (scaling factor ~1e+3); hbr: declared unit implies median SD 196 uM (outside 0.005-50.0 uM); magnitudes fit); channel layout CONSISTENT, 4 outlier recordings.
@@ -119,3 +119,17 @@ Acquisition facts that the recording files do not state, with where each value c
 ## Source files not included in this release
 
 The original upstream files that the BIDS conversion was made from (1 x .png) are not part of this release; only the converted BIDS data are. The exact upstream source is cited in SourceDatasets and in the Source section above.
+
+## Per-recording channel counts and sampling rates
+
+- **Participants & recordings:** `30` participants (`sub-01`..`sub-30`), `78` BIDS recordings (`39` SNIRF fNIRS recordings and `39` EDF EEG recordings).
+- **fNIRS (`nirs`, `.snirf`):** `96` channels per recording (`48` `NIRSCWHBO` + `48` `NIRSCWHBR` channels across `24` measurement locations) sampled at `10` Hz (`10.0` Hz).
+- **EEG (`eeg`, `.edf`):** `37` channels per recording (`32` `EEG` + `5` `MISC` channels) sampled at `1000` Hz (`1000.0` Hz).
+
+## Directory layout
+
+- `dataset_description.json`, `README`, `CHANGES`, `LICENSE`, `participants.tsv`, `participants.json`: BIDS root metadata and official CC-BY-4.0 license text.
+- `sub-01/` .. `sub-30/nirs/` and `sub-01/` .. `sub-30/eeg/`: 39 `*_nirs.snirf` and 39 `*_eeg.edf` recordings with BIDS sidecars.
+- `sourcedata/`: 126 retained source and provenance files (`sourcedata/README`, `sourcedata/LICENCE-source.txt`, `sourcedata/subject_map.tsv`, `sourcedata/paper/`, and `sourcedata/mendeley_tsfs9fhn5y/` with `119` retained upstream `.edf`/`.txt` files plus `MANIFEST.tsv` and `EXCLUDED.tsv`).
+- `code/`: BIDS conversion, processing, and quality-check scripts.
+- `derivatives/neuralreport/`: automated signal-quality summary.
