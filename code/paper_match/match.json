@@ -16,13 +16,13 @@
   "title": "Simultaneous EEG-fNIRS Data on Learning Capability via Implicit Learning Induced by Cognitive Tasks",
   "source_kind": "repository record (DataCite / repository API)",
   "source_url": "https://api.datacite.org/dois/10.17632%2Ftsfs9fhn5y",
-  "indexed_text": "text/nm000835__9.txt",
+  "indexed_text": "upstream_text_record",
   "kind": "repository-record",
   "first_author": "Kaewkamnerdpong, Boonserm",
   "year": 2026,
   "licence_of_this_copy": "info:eu-repo/semantics/openAccess; https://creativecommons.org/licenses/by/4.0/legalcode",
-  "plain_text": "text/nm000835.txt",
-  "meta": "text/nm000835.meta.json"
+  "plain_text": "upstream_text_record",
+  "meta": "upstream_metadata_record"
  },
  "association": {
   "verdict": "confirmed",
@@ -33,7 +33,7 @@
     "deposit": "ReferencesAndLinks doi:10.17632/tsfs9fhn5y and doi:10.3390/data10080131",
     "quote": "Simultaneous EEG-fNIRS Data on Learning Capability via Implicit Learning Induced by Cognitive Tasks. Data 2025, 10, 131.",
     "location": "record > description (Abstract)",
-    "source": "https://api.datacite.org/dois/10.17632%2Ftsfs9fhn5y [repository record (DataCite / repository API); paper doi:10.17632/tsfs9fhn5y; record > description (Abstract), paragraph 6 of text/nm000835__9.txt]",
+    "source": "https://api.datacite.org/dois/10.17632%2Ftsfs9fhn5y [repository record (DataCite / repository API); paper doi:10.17632/tsfs9fhn5y; record > description (Abstract), paragraph 6 of upstream_text_record]",
     "prior_deposit_snapshot": "ReferencesAndLinks doi:10.17632/tsfs9fhn5y and doi:10.3390/data10080131"
    },
    {
@@ -42,7 +42,7 @@
     "deposit": "Current exact main: 30 subjects; nirs39, eeg39",
     "quote": "This dataset comprised EEG and fNIRS data from thirty healthy adults (age 21-29) while undergoing cognitive serial reaction times task experiments.",
     "location": "record > description (Abstract)",
-    "source": "https://api.datacite.org/dois/10.17632%2Ftsfs9fhn5y [repository record (DataCite / repository API); paper doi:10.17632/tsfs9fhn5y; record > description (Abstract), paragraph 5 of text/nm000835__9.txt]",
+    "source": "https://api.datacite.org/dois/10.17632%2Ftsfs9fhn5y [repository record (DataCite / repository API); paper doi:10.17632/tsfs9fhn5y; record > description (Abstract), paragraph 5 of upstream_text_record]",
     "prior_deposit_snapshot": "30 sub-* folders, ages 21-29"
    },
    {
@@ -51,7 +51,7 @@
     "deposit": "Current tasks {\"implicitlearning\": 39}",
     "quote": "while undergoing cognitive serial reaction times task experiments",
     "location": "record > description (Abstract)",
-    "source": "https://api.datacite.org/dois/10.17632%2Ftsfs9fhn5y [repository record (DataCite / repository API); paper doi:10.17632/tsfs9fhn5y; record > description (Abstract), paragraph 5 of text/nm000835__9.txt]",
+    "source": "https://api.datacite.org/dois/10.17632%2Ftsfs9fhn5y [repository record (DataCite / repository API); paper doi:10.17632/tsfs9fhn5y; record > description (Abstract), paragraph 5 of upstream_text_record]",
     "prior_deposit_snapshot": "TaskName implicitlearning"
    },
    {
@@ -90,7 +90,7 @@
     "value": 30,
     "quote": "This dataset comprised EEG and fNIRS data from thirty healthy adults (age 21-29)",
     "location": "record > description (Abstract)",
-    "source": "https://api.datacite.org/dois/10.17632%2Ftsfs9fhn5y [repository record (DataCite / repository API); paper doi:10.17632/tsfs9fhn5y; record > description (Abstract), paragraph 5 of text/nm000835__9.txt]"
+    "source": "https://api.datacite.org/dois/10.17632%2Ftsfs9fhn5y [repository record (DataCite / repository API); paper doi:10.17632/tsfs9fhn5y; record > description (Abstract), paragraph 5 of upstream_text_record]"
    },
    "verdict": "agree"
   },
@@ -110,7 +110,7 @@
     ],
     "quote": "This dataset comprised EEG and fNIRS data from thirty healthy adults (age 21-29)",
     "location": "record > description (Abstract)",
-    "source": "https://api.datacite.org/dois/10.17632%2Ftsfs9fhn5y [repository record (DataCite / repository API); paper doi:10.17632/tsfs9fhn5y; record > description (Abstract), paragraph 5 of text/nm000835__9.txt]"
+    "source": "https://api.datacite.org/dois/10.17632%2Ftsfs9fhn5y [repository record (DataCite / repository API); paper doi:10.17632/tsfs9fhn5y; record > description (Abstract), paragraph 5 of upstream_text_record]"
    },
    "verdict": "agree"
   },
@@ -124,7 +124,7 @@
     "value": "years",
     "quote": "This dataset comprised EEG and fNIRS data from thirty healthy adults (age 21-29)",
     "location": "record > description (Abstract)",
-    "source": "https://api.datacite.org/dois/10.17632%2Ftsfs9fhn5y [repository record (DataCite / repository API); paper doi:10.17632/tsfs9fhn5y; record > description (Abstract), paragraph 5 of text/nm000835__9.txt]"
+    "source": "https://api.datacite.org/dois/10.17632%2Ftsfs9fhn5y [repository record (DataCite / repository API); paper doi:10.17632/tsfs9fhn5y; record > description (Abstract), paragraph 5 of upstream_text_record]"
    },
    "verdict": "agree",
    "note": "unit implied"
@@ -136,7 +136,7 @@
     "value": "adults",
     "quote": "This dataset comprised EEG and fNIRS data from thirty healthy adults (age 21-29)",
     "location": "record > description (Abstract)",
-    "source": "https://api.datacite.org/dois/10.17632%2Ftsfs9fhn5y [repository record (DataCite / repository API); paper doi:10.17632/tsfs9fhn5y; record > description (Abstract), paragraph 5 of text/nm000835__9.txt]"
+    "source": "https://api.datacite.org/dois/10.17632%2Ftsfs9fhn5y [repository record (DataCite / repository API); paper doi:10.17632/tsfs9fhn5y; record > description (Abstract), paragraph 5 of upstream_text_record]"
    },
    "verdict": "fill"
   }

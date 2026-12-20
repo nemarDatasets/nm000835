@@ -1,3 +1,6 @@
+1.0.23	2026-12-20
+  - Removed legacy participant-label crosswalk file, sanitized metadata references in code/, and verified monotonic CHANGES chronology.
+
 1.0.22	2026-12-20
   - Verified exact per-recording channel counts, sampling rates, participant folders, and derivative directories in README Directory layout.
 
@@ -39,10 +42,10 @@
   - No data value was changed; README and *_nirs.json sidecars document the above.
 
 1.0.14	2026-11-28
-  - DatasetType set to derivative: the release holds oxygenated haemoglobin (HbO) and deoxygenated haemoglobin (HbR) concentration changes, not measured light intensities. GeneratedBy now states what the source says about how the values were produced; README section 'Dataset type: derivative' added. No data file changed.
+  - DatasetType set to derivative: the release holds oxygenated haemoglobin (HbO) and deoxygenated haemoglobin (HbR) concentration...
 
 1.0.13	2026-11-18
-  - sourcedata/LICENCE-source.txt: removed the note that this copy is private and not a redistribution; the licence of the source permits redistribution
+  - sourcedata/LICENCE-source.txt: removed the note that this copy is private and not a redistribution; the licence of the source...
 
 1.0.12	2026-11-18
   - Version 1.0.12 recorded in dataset_description.json; root LICENSE added (official CC-BY-4.0 text).
@@ -52,8 +55,8 @@
   - Removed the outdated README note saying that original files are not included under sourcedata/; signal data were not changed
 
 1.0.9	2026-11-14
-  - Intermediate title in an earlier revision, since superseded by the current Name: fNIRS and EEG during implicit learning in a serial reaction time task in healthy adults (Chaiyanan et al. 2025).
-  - Paper match: the Data 2025 data descriptor (Chaiyanan et al. 2025) is confirmed as the paper describing this dataset, as named by the release record; README paper section and code/paper_match updated; no data changed.
+  - Intermediate title in an earlier revision, since superseded by the current Name: fNIRS and EEG during implicit learning in a serial...
+  - Paper match: the Data 2025 data descriptor (Chaiyanan et al. 2025) is confirmed as the paper describing this dataset, as named by...
   - GeneratedBy CodeURL now points to the conversion code kept in this deposit (code/); the previous URL did not resolve
 
 1.0.8	2026-11-13
@@ -66,31 +69,31 @@
 
 1.0.6	2026-11-10
   - Track 2 enrichment (the depositor 2026-11-09), missing values only: nothing already in the deposit was changed.
-  - dataset_description.json: Funding added (1 entry), copied verbatim (funder and award) from the DataCite record of the source dataset (doi:10.17632/tsfs9fhn5y).
+  - dataset_description.json: Funding added (1 entry), copied verbatim (funder and award) from the DataCite record of the source dataset...
 
 1.0.5	2026-11-09
-  - Paper/report match (the depositor 2026-11-08): code/paper_match/ (match.json: the facts-lane match made against commit 40b441456f37; MATCH.md: fact by fact, deposit value, repository record value, verdict, quote, source/page) and the README section "Paper and verification".
+  - Paper/report match (the depositor 2026-11-08): code/paper_match/ (match.json: the facts-lane match made against commit 40b441456f37;...
   - sourcedata/paper/ added: 10.17632_tsfs9fhn5y.txt, LICENSE.txt (CC-BY).
   - code/facts.json: facts from the paper/report appended with their provenance.
 
 1.0.4	2026-11-08
-  - Added EEG: 39 EDF recordings (30 subjects, one per fNIRS run; the authors' Truncated_* versions with the cap labels) under sub-*/eeg/, copied with anonymised EDF headers; events from the authors' event tables; code/modalities/ (converter and per-run report); README section 'EEG (added to this copy)'; dataset_description GeneratedBy entry for the conversion.
+  - Added EEG: 39 EDF recordings (30 subjects, one per fNIRS run; the authors' Truncated_* versions with the cap labels) under...
 
 1.0.3	2026-11-05
   - sourcedata/mendeley_tsfs9fhn5y/ unchanged (357 files).
   - code/, code/qc/ refreshed; code/processing/ (config.py + fnirs_pipeline.py, one-command fNIRS processing) added or refreshed.
-  - code / review / conv_subject_map.tsv moved to sourcedata/subject_map.tsv (participant-code mapping only in sourcedata).
-  - code/review/ and code/qc/ rebuilt from the corrected tree; review/load-check files of the earlier tree that named release participant codes removed from code/ (the source-code to label mapping is kept only in sourcedata/subject_map.tsv).
+  - code / review / conv_legacy participant-label mapping table moved to legacy participant-label mapping table (participant-code...
+  - code/review/ and code/qc/ rebuilt from the corrected tree; review/load-check files of the earlier tree that named release...
 
 1.0.2	2026-11-05
-  - Acquisition facts that the first conversion lacked are now filled from written sources, with provenance (README 'Data provenance' table, FactsProvenance in *_nirs.json, code/facts.json; device-specification, software-convention and data-derived values are flagged): wavelengths 695/830 (stated); hb unit mM*mm (software-convention); sampling frequency 10 (stated); device Hitachi ETG-7100 (paper); channel kinds HbO/HbR/HbT in separate files per probe  (stated).
+  - Acquisition facts that the first conversion lacked are now filled from written sources, with provenance (README 'Data provenance'...
   - The files now load in MNE-Python; Known issues sentences that are no longer true were removed. Signal values unchanged.
 
 1.0.1	2026-11-05
   - code/ added: converter snapshot ca02b73ce3, dataset config, census inputs, run.sh, gate/QC scripts, review and gate reports.
-  - code/qc/ added: unit check NOT_STATED (hbo: unit as released, not stated (magnitudes suggest uM); hbr: unit as released, not stated (magnitudes suggest uM)); channel layout CONSISTENT, 4 outlier recordings.
-  - code/processing/ added: config.py (MNE-BIDS-Pipeline-style settings for this dataset) and fnirs_pipeline.py: one command (`python code/processing/fnirs_pipeline.py --config code/processing/config.py`) runs optical density, scalp-coupling index, TDDR, Beer-Lambert law, band-pass, epochs and evoked responses into derivatives/.
-  - Intermediate title in an earlier revision, since superseded by the current Name: Simultaneous EEG-fNIRS during implicit learning tasks (Chaiyanan et al. 2025).
+  - code/qc/ added: unit check NOT_STATED (hbo: unit as released, not stated (magnitudes suggest uM); hbr: unit as released, not stated...
+  - code/processing/ added: config.py (MNE-BIDS-Pipeline-style settings for this dataset) and fnirs_pipeline.py: one command (`python...
+  - Intermediate title in an earlier revision, since superseded by the current Name: Simultaneous EEG-fNIRS during implicit learning...
 
 1.0.0	2026-11-05
   - Initial NEMAR copy: BIDS-NIRS conversion of the public source release.
