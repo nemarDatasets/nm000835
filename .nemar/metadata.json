@@ -2,8 +2,8 @@
   "version": "2.0",
   "pipeline_stage": "validated",
   "title": "Simultaneous EEG-fNIRS Data on Learning Capability via Implicit Learning Induced by Cognitive Tasks",
-  "description": "Simultaneous EEG and fNIRS recordings from 30 participants performing cognitive tasks designed to induce implicit learning. The dataset supports investigation of the relationship between implicit learning events and neurological signal characteristics. fNIRS data (HbO and HbR concentration changes, measured with a Hitachi ETG-7100 at 10 Hz) are provided in BIDS-NIRS/SNIRF format alongside the simultaneous EEG.",
-  "methods_description": "Hemodynamic activity was measured with a Hitachi ETG-7100 optical topography system (wavelengths 695 and 830 nm, 10 Hz sampling) with two 24-channel probes, simultaneously with EEG. Participants answered questions during the implicit learning task, with event marks for question and answer. The Hitachi csv exports were converted unchanged to SNIRF.",
+  "description": "Simultaneous EEG and fNIRS recordings from 30 participants (aged 21-29) performing cognitive tasks designed to induce implicit learning. The dataset supports study of the relationship between implicit learning events and neurological signal characteristics. fNIRS data (HbO and HbR concentration changes, Hitachi ETG-7100, 10 Hz) are provided in BIDS-NIRS/SNIRF format together with the simultaneous EEG.",
+  "methods_description": "Hemodynamic activity was measured with a Hitachi ETG-7100 optical topography system (695 and 830 nm wavelengths, 10 Hz sampling, 24 channels per probe) simultaneously with EEG while participants answered questions in an implicit learning task. Event marks denote question onset and answer given. Hemoglobin concentration changes were converted to SNIRF unchanged from the source release.",
   "license": "CC-BY-4.0",
   "dataset_type": "derivative",
   "authors": {
@@ -109,5 +109,5 @@
     ".txt",
     ".yml"
   ],
-  "source_hash": "39b0c004ad3683fcafae50f82b61791c559b23ccdd7964cda3be9225b61d4bf1"
+  "source_hash": "a4fe181863cce55cc083c9f172504a3690474b19befb680e09fcb6f043a8df1e"
 }
