@@ -32,7 +32,7 @@ Kaewkamnerdpong, Boonserm, Angsuwatanakul, Thanate, Iramina, Keiji, Chaiyanan, C
 
 ## At a glance
 
-- 30 participant(s); 39 SNIRF recording(s); task(s): implicitlearning; device (sidecar): Hitachi; sampling 10.0 Hz (conversion is converted from upstream recordings; details in Conversion below).
+- 30 participant(s); 39 SNIRF recording(s); task(s): implicitlearning; device (sidecar): Hitachi; sampling 10.0 Hz (conversion is converted from upstream recordings; see the Conversion section).
 
 ## Contents of this copy
 
@@ -130,5 +130,6 @@ The original upstream files that the BIDS conversion was made from (1 x .png) ar
 
 - `dataset_description.json`, `README`, `CHANGES`, `LICENSE`, `participants.tsv`, `participants.json`, `task-implicitlearning_events.json`: BIDS root metadata, task event sidecars, and official `CC-BY-4.0` license text.
 - `sub-01/` .. `sub-30/nirs/` and `sub-01/` .. `sub-30/eeg/` (`30` participant folders): `39` `*_nirs.snirf` (`96` channels at `10` Hz) and `39` `*_eeg.edf` (`37` channels at `1000` Hz) recordings and BIDS sidecars.
+- `derivatives/neuralreport/`: automated quality-control derivative (`README.md`, `dataset_description.json`, `report.html`, `summary.json`).
 - `sourcedata/`: retained upstream provenance and manifest text files (see `sourcedata/README`).
 - `code/`: BIDS conversion and curation scripts.
