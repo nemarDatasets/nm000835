@@ -13,7 +13,7 @@ The gate could not catch this because it compared against the same (wrong) censu
 ### P0-1 Wrong subject/run assignment: 9 subjects merged into sub-01 and sub-02
 - Evidence: source HBA csv names are `S00NN[_PartK]_HBA_Probe{1,2}_{Oxy,Deoxy,Total}.csv`; 30 distinct S-codes,
   9 of them (S0008, 10, 13, 19, 21, 22, 23, 27, 29) split into Part1/Part2 (234 files = 39 recordings x 6).
-  conv/subject_map.tsv maps source codes "1".."30" with rule `census` for all 39 (conversion_report subject_rules
+  conv/participant_labels.tsv maps source codes "1".."30" with rule `census` for all 39 (conversion_report subject_rules
   {'census': 39}). Sample counts match exactly: sub-01 run-1 = S0001 (22686), sub-01 run-2..10 = S0008/10/13/19/21/
   22/23/27/29 _Part1 (6044, 7913, 9961, 2075, 8470, 5676, 8149, 3686, 3024); sub-02 run-1 = S0002 (12129),
   sub-02 run-2..10 = the same subjects' _Part2 (6745 ... 20336). Subjects 08,10,13,19,21,22,23,27,29 are absent.
@@ -50,7 +50,7 @@ The gate could not catch this because it compared against the same (wrong) censu
   converter (true), could add one line that the export is already 0.1 s moving-averaged.
 
 ## Checks performed
-- Packet, gate report, conversion_report (39 records), subject_map.tsv, config, census row and measure3 record.
+- Packet, gate report, conversion_report (39 records), participant_labels.tsv, config, census row and measure3 record.
 - Listed source tree; counted S-codes/Part tokens; matched n_times of all sub-01/sub-02 runs to source line counts.
 - Read source header (S0001 Probe1 Oxy): Sampling Period 0.1 s (fs 10 OK), Wave 695/830 (Hb data, wavelength n/a OK),
   header contains a measurement date and patient fields -> SNIRF MeasurementDate/Time 'unknown', SubjectID '01' (OK).

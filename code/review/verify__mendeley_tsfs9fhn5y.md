@@ -6,7 +6,7 @@ Gate: STATE last = gated_ok (2026-11-05T10:17:34Z), snapshot 1705619bfe, privacy
 
 --- previous verify ---
 VERIFY: RESOLVED
-P0-1 RESOLVED config subject_regex `(?:^|/)S0*(\d+)_`, run_regex `_Part(\d+)_`, subjects_expected 30 (code/73d18a11e3 configs); gate_report subjects=30 GATE_OK; 39 snirf; subject_map 1..30 -> 01..30; sub-01 22686 samples (=S0001), sub-02 12129 (=S0002), sub-08 run-1 6044 / run-2 6745 (=S0008 Part1/Part2); participants.tsv 30 rows.
+P0-1 RESOLVED config subject_regex `(?:^|/)S0*(\d+)_`, run_regex `_Part(\d+)_`, subjects_expected 30 (code/73d18a11e3 configs); gate_report subjects=30 GATE_OK; 39 snirf; participant_labels 1..30 -> 01..30; sub-01 22686 samples (=S0001), sub-02 12129 (=S0002), sub-08 run-1 6044 / run-2 6745 (=S0008 Part1/Part2); participants.tsv 30 rows.
 P1-2 RESOLVED bids/README line 54 states reversed polarity for CH4, CH8, CH10, CH11, CH12, CH16, CH21 of probe 1 and probe 2, values unchanged.
 
 Notes: STATE last = gated_ok (2026-11-05T04:11:19Z), snapshot 73d18a11e3. Subject labels are zero-padded digits (01..30), not name-like.

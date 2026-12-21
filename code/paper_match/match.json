@@ -242,7 +242,7 @@
   },
   "source_maps": [
    {
-    "file": "sourcedata/subject_map.tsv",
+    "file": "sourcedata/participant_labels.tsv",
     "rows": 30,
     "sha256": "70aa5dd6e6c114d0de0076813fb7a6495f6cc637b8963fb4d1e859190fa60d7d",
     "old_map_rows": 30,

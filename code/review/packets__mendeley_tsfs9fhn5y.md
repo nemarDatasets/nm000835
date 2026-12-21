@@ -113,7 +113,7 @@
     {
       "Name": "fnirs_bids",
       "Version": "ca02b73ce3",
-      "CodeURL": "https://github.com/nemar-curation/ieeg-discovery-agent/tree/fnirs-bids/scripts/fnirs_bids",
+      "CodeURL": "https://github.com/nemar-curation/bids-converter/tree/fnirs-bids/scripts/fnirs_bids",
       "Description": "Conversion of the public release to BIDS-NIRS for a NEMAR BIDS deposit"
     }
   ],
@@ -186,7 +186,7 @@ NEMAR BIDS deposit of a public fNIRS data release, converted to BIDS-NIRS (BIDS 
 
 ## Original description (repository metadata, shortened)
 
-The dataset procured by this research was used to systematically identify the relationship between implicit learning events and neurological signals’ characteristics by measuring the participant’s brain state as they performed cognitive tasks experiments. Implicit learning is the ability to learn [...]
+The dataset procured by this research was used to systematically identify the relationship between implicit learning events and neurological signals’ characteristics by measuring the participant’s brain state as they performed cognitive tasks experiments. Implicit learning is the ability to learn 
 
 ## Source
 

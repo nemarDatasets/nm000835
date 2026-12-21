@@ -9,7 +9,7 @@ import json
 import re
 
 SECTION_RX = re.compile(r'^## (Added modalities|EEG|Physiology|Motion)\b', re.M)
-CODE_URL = 'https://github.com/eegdash/ieeg-discovery-agent/tree/fnirs-modal-1108/scripts/fnirs_modal'
+CODE_URL = 'https://github.com/eegdash/bids-converter/tree/fnirs-modal-1108/scripts/fnirs_modal'
 
 
 def generated_by(commit: str, modalities) -> dict:
