@@ -2,8 +2,8 @@
   "version": "2.0",
   "pipeline_stage": "validated",
   "title": "Simultaneous EEG-fNIRS Data on Learning Capability via Implicit Learning Induced by Cognitive Tasks",
-  "description": "Simultaneous EEG and functional near-infrared spectroscopy (fNIRS) recordings from 30 participants (aged 21-29) performing cognitive tasks designed to induce implicit learning. The data were collected to examine the relationship between implicit learning events and neurological signal characteristics. fNIRS was recorded with a Hitachi ETG-7100 system at 10 Hz and provides HbO and HbR concentration changes. This copy is converted to BIDS-NIRS (SNIRF) and includes the simultaneous EEG recordings.",
-  "methods_description": "Hemodynamic activity was measured with a Hitachi ETG-7100 optical topography system (695 and 830 nm wavelengths, 10 Hz sampling) simultaneously with EEG while participants answered questions in a cognitive task. Event marks code question presentation and answer. Hemoglobin concentration changes are stored as exported by the device software.",
+  "description": "Simultaneous EEG and functional near-infrared spectroscopy (fNIRS) recordings from 30 participants performing cognitive tasks designed to induce implicit learning. The dataset supports investigation of the relationship between implicit learning events and neurological signal characteristics. fNIRS data (HbO and HbR concentration changes) were acquired with a Hitachi ETG-7100 system at 10 Hz and are provided in BIDS-NIRS (SNIRF) format alongside EEG recordings.",
+  "methods_description": "Hemodynamic activity was measured with a Hitachi ETG-7100 optical topography system (wavelengths 695 and 830 nm, 10 Hz sampling) simultaneously with EEG while participants performed question-and-answer cognitive tasks. Hitachi csv exports were converted to SNIRF with HbO/HbR channels; values were left unchanged.",
   "license": "CC-BY-4.0",
   "dataset_type": "derivative",
   "authors": {
@@ -56,7 +56,14 @@
       "term": "hemoglobin concentration"
     },
     {
-      "term": "simultaneous EEG-fNIRS"
+      "term": "Learning",
+      "subject_scheme": "MeSH",
+      "value_uri": "http://id.nlm.nih.gov/mesh/D007858"
+    },
+    {
+      "term": "Spectroscopy, Near-Infrared",
+      "subject_scheme": "MeSH",
+      "value_uri": "http://id.nlm.nih.gov/mesh/D019265"
     }
   ],
   "related_identifiers": [
@@ -93,7 +100,7 @@
     "nirs"
   ],
   "sizes": [
-    "22.09 GB (550 files)"
+    "13.94 GB (432 files)"
   ],
   "formats": [
     ".edf",
@@ -107,5 +114,5 @@
     ".txt",
     ".yml"
   ],
-  "source_hash": "4cb67da1a8a4c6f329aa5e555a4ca8dcc390e6826c6920bd8a4b668e263b0161"
+  "source_hash": "2e0a1d6b3bc39ee1585f5e65a0182c4f2d7ad5ba8564d2976053c242b8aba4a3"
 }
