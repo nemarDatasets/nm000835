@@ -2,8 +2,8 @@
   "version": "2.0",
   "pipeline_stage": "validated",
   "title": "Simultaneous EEG-fNIRS Data on Learning Capability via Implicit Learning Induced by Cognitive Tasks",
-  "description": "Simultaneous EEG and functional near-infrared spectroscopy (fNIRS) recordings from 30 participants performing cognitive tasks designed to induce implicit learning. The dataset supports investigation of the relationship between implicit learning events and neurological signal characteristics. fNIRS data (HbO and HbR concentration changes) were acquired with a Hitachi ETG-7100 system at 10 Hz and are provided in BIDS-NIRS (SNIRF) format alongside EEG recordings.",
-  "methods_description": "Hemodynamic activity was measured with a Hitachi ETG-7100 optical topography system (wavelengths 695 and 830 nm, 10 Hz sampling) simultaneously with EEG while participants performed question-and-answer cognitive tasks. Hitachi csv exports were converted to SNIRF with HbO/HbR channels; values were left unchanged.",
+  "description": "Simultaneous EEG and fNIRS recordings from 30 participants performing cognitive tasks designed to induce implicit learning. The dataset supports investigation of the relationship between implicit learning events and neurological signal characteristics. fNIRS data were acquired with a Hitachi ETG-7100 system at 10 Hz and are provided as oxygenated and deoxygenated haemoglobin concentration changes in BIDS-NIRS (SNIRF) format, together with the EEG recordings.",
+  "methods_description": "Hemodynamic activity was measured with a Hitachi ETG-7100 optical topography system (wavelengths 695 and 830 nm, 10 Hz sampling) with two probes of 24 channels each, simultaneously with EEG, while participants answered questions in an implicit learning task. Event marks denote question presentation and answer.",
   "license": "CC-BY-4.0",
   "dataset_type": "derivative",
   "authors": {
@@ -59,11 +59,6 @@
       "term": "Learning",
       "subject_scheme": "MeSH",
       "value_uri": "http://id.nlm.nih.gov/mesh/D007858"
-    },
-    {
-      "term": "Spectroscopy, Near-Infrared",
-      "subject_scheme": "MeSH",
-      "value_uri": "http://id.nlm.nih.gov/mesh/D019265"
     }
   ],
   "related_identifiers": [
@@ -114,5 +109,5 @@
     ".txt",
     ".yml"
   ],
-  "source_hash": "2e0a1d6b3bc39ee1585f5e65a0182c4f2d7ad5ba8564d2976053c242b8aba4a3"
+  "source_hash": "0968358ebb04bbdad9e7148aa3633529f89e8c1cbf7b3302850f61b80bf022c6"
 }
