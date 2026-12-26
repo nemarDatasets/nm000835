@@ -5,6 +5,7 @@
   - EEG and fNIRS sidecars: device manufacturer and model added from the paper; question and answer event codes described.
   - participants.json: label and sex descriptions corrected. Removed the outdated DatasetVersion field.
   - code/: removed references to unrelated datasets and corrected code/README. No recording changed.
+  - code/: removed the internal file-measurement record and the paper-match notes; code/README says that the conversion script does not run without that record.
 
 1.0.24	2026-12-21
   - 2026-12-25 NEMAR admin edit: removed sourcedata/ (original source files); no recording, channel or event file changed.
