@@ -1,12 +1,16 @@
 {
   "participant_id": {
-    "Description": "BIDS subject label (source code kept when it is a plain code; otherwise replaced by p### to avoid identifying names)"
+    "Description": "Unique participant label. Labels sub-01 to sub-30 follow the study participant numbering of the source release."
   },
   "age": {
-    "Description": "Age as given in the source (participants.tsv, or the recording file header)",
+    "Description": "Age at participation as given in the source release",
     "Units": "year"
   },
   "sex": {
-    "Description": "Sex as given in the source"
+    "Description": "Sex as given in the source",
+    "Levels": {
+      "M": "male",
+      "F": "female"
+    }
   }
 }

@@ -1,6 +1,7 @@
 {
     "TaskName": "implicitlearning",
-    "Manufacturer": "n/a",
+    "Manufacturer": "Nihon Kohden",
+    "ManufacturersModelName": "Neurofax EEG-1100",
     "PowerLineFrequency": "n/a",
     "SamplingFrequency": 1000.0,
     "SoftwareFilters": "n/a",
