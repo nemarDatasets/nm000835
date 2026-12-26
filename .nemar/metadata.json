@@ -2,8 +2,8 @@
   "version": "2.0",
   "pipeline_stage": "validated",
   "title": "Simultaneous EEG-fNIRS Data on Learning Capability via Implicit Learning Induced by Cognitive Tasks",
-  "description": "Simultaneous EEG and fNIRS recordings from 30 healthy adults (aged 21-29) performing a serial reaction time task that induces implicit learning. The fNIRS data are HbO/HbR concentration changes from two 24-channel probes, and the EEG data are 32-channel recordings cut to the task period. Participants are grouped by whether they achieved implicit learning, which supports classification and learning-detection models and studies of neurovascular coupling.",
-  "methods_description": "Participants answered colour-box questions on a three-button keypad within 3 s. Questions 1-3 followed explicit rules and question 4 followed a hidden rule, with up to 180 trials per session. fNIRS was recorded with a Hitachi ETG-7100 (10 Hz, 695/830 nm, 48 channels per probe pair) and EEG with a Nihon Kohden Neurofax EEG-1100 (1000 Hz, 32 EEG channels plus 5 MISC).",
+  "description": "Simultaneous EEG and fNIRS recordings from 30 healthy adults (aged 21-29) performing a serial reaction time task designed to induce implicit learning. The dataset supports investigation of relationships between implicit learning events and neural and hemodynamic signal characteristics, including neurovascular coupling, and can be used for classifying participants who did or did not achieve implicit learning. This is a BIDS derivative conversion of the Mendeley Data release, with fNIRS haemoglobin concentration changes and EEG cut to the task period.",
+  "methods_description": "EEG (32 channels plus 5 MISC, 1000 Hz, Nihon Kohden Neurofax EEG-1100) and fNIRS (Hitachi ETG-7100, 48 HbO and 48 HbR channels from two 24-channel probes, 10 Hz) were recorded simultaneously while participants performed a serial reaction time task. Each trial had four questions requiring button-press answers within 3 s; three followed explicit rules and one followed a hidden rule. Implicit learning was assessed in post-experiment interviews.",
   "license": "CC-BY-4.0",
   "dataset_type": "derivative",
   "authors": {
@@ -56,7 +56,14 @@
       "term": "neurovascular coupling"
     },
     {
-      "term": "hemodynamic response"
+      "term": "Learning",
+      "subject_scheme": "MeSH",
+      "value_uri": "http://id.nlm.nih.gov/mesh/D007858"
+    },
+    {
+      "term": "Spectroscopy, Near-Infrared",
+      "subject_scheme": "MeSH",
+      "value_uri": "http://id.nlm.nih.gov/mesh/D019265"
     }
   ],
   "related_identifiers": [
@@ -112,5 +119,5 @@
     ".txt",
     ".yml"
   ],
-  "source_hash": "494479d1100994775bd1e42231d116424d56b2358bbb1ee4b0a2781a9cc77173"
+  "source_hash": "630bc61a114b9006033d420a77ed8fb31e3fc18b295e15f51433a37940a762c6"
 }
