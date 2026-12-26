@@ -82,7 +82,7 @@
   - dataset_description.json: Funding added (1 entry), copied verbatim (funder and award) from the DataCite record of the source dataset...
 
 1.0.5	2026-11-09
-  - Paper/report match (the depositor 2026-11-08): code/paper_match/ (match.json: the facts-lane match made against commit 40b441456f37;...
+  - Paper/report match (2026-11-08): notes comparing this copy with the paper were added under code/; they were removed in 1.0.25.
   - code/facts.json: facts from the paper/report appended with their provenance.
 
 1.0.4	2026-11-08
