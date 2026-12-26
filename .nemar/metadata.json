@@ -2,8 +2,8 @@
   "version": "2.0",
   "pipeline_stage": "validated",
   "title": "Simultaneous EEG-fNIRS Data on Learning Capability via Implicit Learning Induced by Cognitive Tasks",
-  "description": "Simultaneous EEG and fNIRS recordings from 30 healthy adults (aged 21-29) performing a serial reaction time task designed to induce implicit learning. The data support investigation of how neural and hemodynamic signals relate to implicit learning and neurovascular coupling, and can be used to build learning-detection classifiers. This BIDS derivative converts the public Mendeley Data release, with fNIRS stored as haemoglobin concentration changes and EEG cut to the task period.",
-  "methods_description": "Participants performed a serial reaction time task in which each trial presented four questions as pairs of coloured boxes, answered within 3 s on a three-button keypad; three questions followed explicit rules and one followed a hidden rule. fNIRS was recorded with a Hitachi ETG-7100 (96 channels from two 24-channel probes, 10 Hz). EEG was recorded with a Nihon Kohden Neurofax EEG-1100 (32 EEG channels, 1000 Hz).",
+  "description": "Simultaneous EEG and fNIRS recordings from 30 healthy adults (aged 21-29) performing a serial reaction time task designed to induce implicit learning. The dataset pairs electrophysiological activity with hemodynamic responses (HbO/HbR) measured at shared scalp locations, and participants are divided into those who achieved implicit learning and those who did not. It supports research on neurovascular coupling, learning-detection models and classification of implicit learning.",
+  "methods_description": "fNIRS was recorded with a Hitachi ETG-7100 (two 24-channel probes, 10 Hz, 695 and 830 nm) and EEG with a Nihon Kohden Neurofax EEG-1100 (32 EEG channels, 1000 Hz). Participants completed a serial reaction time task of up to 180 trials. Each trial had four questions answered on a three-button keypad within 3 s; questions 1-3 followed explicit rules and question 4 followed a hidden rule.",
   "license": "CC-BY-4.0",
   "dataset_type": "derivative",
   "authors": {
@@ -41,7 +41,10 @@
   },
   "keywords": [
     {
-      "term": "EEG"
+      "term": "Electroencephalography",
+      "subject_scheme": "MeSH",
+      "scheme_uri": "https://id.nlm.nih.gov/mesh/",
+      "value_uri": "http://id.nlm.nih.gov/mesh/D004569"
     },
     {
       "term": "fNIRS"
@@ -56,9 +59,7 @@
       "term": "neurovascular coupling"
     },
     {
-      "term": "Learning",
-      "subject_scheme": "MeSH",
-      "value_uri": "http://id.nlm.nih.gov/mesh/D007858"
+      "term": "hemoglobin concentration"
     }
   ],
   "related_identifiers": [
@@ -114,5 +115,5 @@
     ".txt",
     ".yml"
   ],
-  "source_hash": "630bc61a114b9006033d420a77ed8fb31e3fc18b295e15f51433a37940a762c6"
+  "source_hash": "0443ab1969fd7d2336ab026753a6a48167d1fd28bbb967f18335b35195fe8378"
 }
