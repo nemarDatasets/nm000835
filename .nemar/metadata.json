@@ -2,8 +2,8 @@
   "version": "2.0",
   "pipeline_stage": "validated",
   "title": "Simultaneous EEG-fNIRS Data on Learning Capability via Implicit Learning Induced by Cognitive Tasks",
-  "description": "Simultaneous EEG and fNIRS recordings from 30 healthy adults (aged 21-29) performing a serial reaction time task that induces implicit learning. Participants are grouped by whether they achieved implicit learning, supporting classification and learning-detection models and the study of neurovascular coupling. This BIDS derivative contains haemoglobin concentration changes (HbO/HbR, Hitachi ETG-7100) and 32-channel EEG (Nihon Kohden) converted from the public Mendeley Data release.",
-  "methods_description": "Participants performed a serial reaction time task with up to 180 trials, each with four questions answered within 3 s on a three-button keypad. Questions 1-3 followed explicit rules and question 4 followed a hidden rule. fNIRS was recorded with a Hitachi ETG-7100 (two 24-channel probes, 10 Hz, 695 and 830 nm). EEG was recorded with a Nihon Kohden Neurofax EEG-1100 (32 EEG channels, 1000 Hz). Implicit learning was assessed in post-experiment interviews.",
+  "description": "Simultaneous EEG and fNIRS recordings from 30 healthy adults (aged 21-29) performing a serial reaction time task designed to induce implicit learning. The data support investigation of how neural and hemodynamic signals relate to implicit learning and neurovascular coupling, and can be used to build learning-detection classifiers. This BIDS derivative converts the public Mendeley Data release, with fNIRS stored as haemoglobin concentration changes and EEG cut to the task period.",
+  "methods_description": "Participants performed a serial reaction time task in which each trial presented four questions as pairs of coloured boxes, answered within 3 s on a three-button keypad; three questions followed explicit rules and one followed a hidden rule. fNIRS was recorded with a Hitachi ETG-7100 (96 channels from two 24-channel probes, 10 Hz). EEG was recorded with a Nihon Kohden Neurofax EEG-1100 (32 EEG channels, 1000 Hz).",
   "license": "CC-BY-4.0",
   "dataset_type": "derivative",
   "authors": {
@@ -114,5 +114,5 @@
     ".txt",
     ".yml"
   ],
-  "source_hash": "c739ca6fbddc63a72f99b2789f01ffc0d849ee518d1aa0406a80a9c909d8a831"
+  "source_hash": "630bc61a114b9006033d420a77ed8fb31e3fc18b295e15f51433a37940a762c6"
 }
