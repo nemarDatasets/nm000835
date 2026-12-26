@@ -65,4 +65,4 @@ The source release has 357 files.
 
 ## Known data quality notes
 
-Two participants ( and ) share identical EEG recordings in the upstream Mendeley deposit ( and  have the same SHA-256), while their fNIRS recordings and events differ. Both subjects are retained as released upstream; users analyzing EEG should account for this duplicate pair.
+Two participants (`sub-14` and `sub-25`) share identical EEG recordings in the upstream Mendeley deposit (`Truncated_S0014.edf` and `Truncated_S0025.edf` have the same SHA-256), while their fNIRS recordings and events differ. Both subjects are retained as released upstream; users analyzing EEG should account for this duplicate pair.
