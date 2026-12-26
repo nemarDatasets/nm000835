@@ -8,7 +8,7 @@
   "tier": "light",
   "neuralreport_mode": "metadata_timeline_qc",
   "route_note": "routed stimulus extractor unavailable (SpacyEmbedding requires optional package 'spacy' (not installed in QC environment)); falling back to metadata+timeline QC",
-  "n_subjects": 29,
+  "n_subjects": 30,
   "n_recordings": 38,
   "n_recordings_discovered": 38,
   "recording_hours": 15.507139,
