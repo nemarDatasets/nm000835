@@ -62,7 +62,3 @@ The source release has 357 files.
 - **fNIRS geometry:** the files hold no optode positions, so coordinates are n/a. The csv exports have no source-detector list, so the source and detector numbers are channel numbers, not optode identities.
 - **EEG reference:** not stated in the release, so `EEGReference` is n/a.
 - **EEG MISC channels:** `E`, `DC09`, `EEG Mark1`, `EEG Mark2` and `Events/Markers` are amplifier inputs, triggers and markers outside the 32-electrode cap.
-
-## Known data quality notes
-
-Two participants (`sub-14` and `sub-25`) share identical EEG recordings in the upstream Mendeley deposit (`Truncated_S0014.edf` and `Truncated_S0025.edf` have the same SHA-256), while their fNIRS recordings and events differ. Both subjects are retained as released upstream; users analyzing EEG should account for this duplicate pair.
