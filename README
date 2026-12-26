@@ -40,7 +40,7 @@ The original source files are not included. They are available from the Mendeley
 The source release has 357 files.
 
 - **fNIRS:** the 234 Hitachi csv exports were converted to 39 SNIRF files. Total haemoglobin (HbT) was left out.
-- **EEG:** the release has two EDF versions of each recording. The `Truncated` files, cut to the task by the authors, are included with the authors' event tables for 38 participants. The full-length `Raw` files are not included, and the `Truncated` file named for `sub-25` is not included either; see Known limitations.
+- **EEG:** the release has two EDF versions of each recording. The `Truncated` files, cut to the task by the authors, are included with the authors' event tables: 38 recordings from 29 participants. The full-length `Raw` files are not included, and the `Truncated` file named for `sub-25` is not included either; see Known limitations.
 
 ## Processing
 
@@ -58,6 +58,11 @@ The source release has 357 files.
 
 - **Missing EEG for one participant:** in the source release the truncated EEG files named for two participants are byte-identical, while their event tables and fNIRS files differ. The marker channel inside the shared file matches the first participant's event table at every question onset, so that copy is kept for the first participant and no EEG is shown for the second participant (`sub-25`), whose fNIRS recording is kept. The source record still needs a corrected truncated file for that participant.
 - **Reversed fNIRS polarity:** the source marks channels 4, 8, 10, 11, 12, 16 and 21 of both probes as reversed. Values were copied unchanged, so flip the sign of these channels before analysis.
+- **fNIRS channels marked bad:** 34 channel rows in six recordings, always the HbO and HbR rows of one channel. The reasons are in the channel tables.
+  - No signal in the whole recording: S14_D14 in both runs of `sub-08`, and S23_D23 in `sub-28`.
+  - Constant at the start, normal afterwards: S11_D11 in `sub-08` run-1 for the first 174 s, and 11 channels in `sub-17` for the first 354 to 641 s (S6, S9, S15, S19, S22, S24, S30, S33, S41, S43 and S46).
+  - Almost no signal: S12_D12 in `sub-20`.
+  - Signal that changes only in steps: S1_D1 in `sub-23` run-2, unchanged from one sample to the next in 89% of the samples.
 - **fNIRS unit:** the release does not state one. `mM.mm` in `channels.tsv` follows the usual convention for Hitachi ETG exports.
 - **fNIRS geometry:** the files hold no optode positions, so coordinates are n/a. The csv exports have no source-detector list, so the source and detector numbers are channel numbers, not optode identities.
 - **EEG reference:** not stated in the release, so `EEGReference` is n/a.

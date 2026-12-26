@@ -1,4 +1,7 @@
 1.0.26	2026-12-26
+  - Marked four more fNIRS channel rows as bad, with the reason in the channel tables: S12_D12 in sub-20 and S1_D1 in sub-23 run-2.
+  - README: listed all 34 fNIRS channel rows marked bad and corrected the number of EEG recordings and participants.
+  - code/: replaced a project identifier in a script comment. No recording or event file changed.
   - Removed the EEG copy filed under one participant after finding that the source release holds byte-identical truncated EEG files for two participants; the marker channel matches the other participant, so that participant keeps fNIRS only and the README explains why.
   - Removed cross-references to other deposits from the conversion code and restored the licence file from the licence tool. No other recording changed.
 
