@@ -60,7 +60,7 @@ The source release has 357 files.
 - **Reversed fNIRS polarity:** the source marks channels 4, 8, 10, 11, 12, 16 and 21 of both probes as reversed. Values were copied unchanged, so flip the sign of these channels before analysis.
 - **fNIRS channels marked bad:** 34 channel rows in six recordings, always the HbO and HbR rows of one channel. The reasons are in the channel tables.
   - No signal in the whole recording: S14_D14 in both runs of `sub-08`, and S23_D23 in `sub-28`.
-  - Constant at the start, normal afterwards: S11_D11 in `sub-08` run-1 for the first 174 s, and 11 channels in `sub-17` for the first 354 to 641 s (S6, S9, S15, S19, S22, S24, S30, S33, S41, S43 and S46).
+  - Constant at the start, noisier than most channels afterwards: S11_D11 in `sub-08` run-1 for the first 174 s, and 11 channels in `sub-17` for the first 354 to 641 s (S6, S9, S15, S19, S22, S24, S30, S33, S41, S43 and S46).
   - Almost no signal: S12_D12 in `sub-20`.
   - Signal that changes only in steps: S1_D1 in `sub-23` run-2, unchanged from one sample to the next in 89% of the samples.
 - **fNIRS unit:** the release does not state one. `mM.mm` in `channels.tsv` follows the usual convention for Hitachi ETG exports.
