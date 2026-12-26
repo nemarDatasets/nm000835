@@ -26,11 +26,11 @@ Each trial has four questions. A question is a pair of coloured boxes on the mon
 
 ## Contents
 
-- **Participants and recordings:** `30` participants (`sub-01` to `sub-30`) and `78` recordings: `39` fNIRS and `39` EEG. Nine participants took a break and have two parts, `run-1` and `run-2`.
+- **Participants and recordings:** `30` participants (`sub-01` to `sub-30`) and `77` recordings: `39` fNIRS and `38` EEG. Nine participants took a break and have two parts, `run-1` and `run-2`. One participant (`sub-25`) has fNIRS only; see Known limitations.
 - **fNIRS (`nirs`, `.snirf`):** `96` channels per recording (`48` HbO and `48` HbR, from two 24-channel probes) at `10` Hz, 16.518 h in total. Device: Hitachi ETG-7100.
-- **EEG (`eeg`, `.edf`):** `37` channels per recording (`32` EEG and `5` MISC) at `1000` Hz, 16.132 h in total. Device: Nihon Kohden Neurofax EEG-1100.
+- **EEG (`eeg`, `.edf`):** `37` channels per recording (`32` EEG and `5` MISC) at `1000` Hz, 15.507 h in total. Device: Nihon Kohden Neurofax EEG-1100.
 - **`participants.tsv`:** age and sex, from the source release. The implicit-learning group of each participant is not included; it is listed in the source release.
-- **`derivatives/neuralreport/`:** an automated quality report of the 39 EEG recordings. It does not cover the fNIRS recordings.
+- **`derivatives/neuralreport/`:** an automated quality report of the 38 EEG recordings. It does not cover the fNIRS recordings.
 - **`code/`:** conversion, processing and quality-check code; see `code/README`.
 
 The original source files are not included. They are available from the Mendeley Data record above.
@@ -40,7 +40,7 @@ The original source files are not included. They are available from the Mendeley
 The source release has 357 files.
 
 - **fNIRS:** the 234 Hitachi csv exports were converted to 39 SNIRF files. Total haemoglobin (HbT) was left out.
-- **EEG:** the release has two EDF versions of each recording. The 39 `Truncated` files, cut to the task by the authors, are included with the authors' event tables. The 39 full-length `Raw` files are not included.
+- **EEG:** the release has two EDF versions of each recording. The `Truncated` files, cut to the task by the authors, are included with the authors' event tables for 38 participants. The full-length `Raw` files are not included, and the `Truncated` file named for `sub-25` is not included either; see Known limitations.
 
 ## Processing
 
@@ -51,11 +51,12 @@ The source release has 357 files.
 ## Events
 
 - **fNIRS:** 36724 events. `1` = question asked; `2` = answer to the preceding question. Consecutive `1` events mean an unanswered question.
-- **EEG:** 35584 events from the authors' tables. `Q1` to `Q4` = question onset; `ans` = answer. The tables also contain `begin`, `start`, `error`, `nan` and `qOne` to `qFour`, which the source does not define; they are kept as released.
+- **EEG:** 34159 events from the authors' tables. `Q1` to `Q4` = question onset; `ans` = answer. The tables also contain `begin`, `start`, `error`, `nan` and `qOne` to `qFour`, which the source does not define; they are kept as released.
 - **Rows left out:** 813 EEG table rows without an event type, and 91 rows that lie after the end of their EDF file (sub-06: 50, sub-08 run-2: 39, sub-03: 2).
 
 ## Known limitations
 
+- **Missing EEG for one participant:** in the source release the truncated EEG files named for two participants are byte-identical, while their event tables and fNIRS files differ. The marker channel inside the shared file matches the first participant's event table at every question onset, so that copy is kept for the first participant and no EEG is shown for the second participant (`sub-25`), whose fNIRS recording is kept. The source record still needs a corrected truncated file for that participant.
 - **Reversed fNIRS polarity:** the source marks channels 4, 8, 10, 11, 12, 16 and 21 of both probes as reversed. Values were copied unchanged, so flip the sign of these channels before analysis.
 - **fNIRS unit:** the release does not state one. `mM.mm` in `channels.tsv` follows the usual convention for Hitachi ETG exports.
 - **fNIRS geometry:** the files hold no optode positions, so coordinates are n/a. The csv exports have no source-detector list, so the source and detector numbers are channel numbers, not optode identities.

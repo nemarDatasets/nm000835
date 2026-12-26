@@ -1,3 +1,7 @@
+1.0.26	2026-12-26
+  - Removed the EEG copy filed under one participant after finding that the source release holds byte-identical truncated EEG files for two participants; the marker channel matches the other participant, so that participant keeps fNIRS only and the README explains why.
+  - Removed cross-references to other deposits from the conversion code and restored the licence file from the licence tool. No other recording changed.
+
 1.0.25	2026-12-26
   - README rewritten to match the current files: complete source description, what was converted, processing, events and known limitations.
   - SourceDatasets now cites version 2 of the Mendeley Data record, the version that was converted (was version 1).
