@@ -2,8 +2,8 @@
   "version": "2.0",
   "pipeline_stage": "validated",
   "title": "Simultaneous EEG-fNIRS Data on Learning Capability via Implicit Learning Induced by Cognitive Tasks",
-  "description": "Simultaneous EEG and fNIRS recordings from 30 participants performing cognitive tasks designed to induce implicit learning. The dataset supports investigation of the relationship between implicit learning events and neurological signal characteristics. fNIRS data were acquired with a Hitachi ETG-7100 system at 10 Hz and are provided as oxygenated and deoxygenated haemoglobin concentration changes in BIDS-NIRS (SNIRF) format, together with the EEG recordings.",
-  "methods_description": "Hemodynamic activity was measured with a Hitachi ETG-7100 optical topography system (wavelengths 695 and 830 nm, 10 Hz sampling) with two probes of 24 channels each, simultaneously with EEG, while participants answered questions in an implicit learning task. Event marks denote question presentation and answer.",
+  "description": "Simultaneous EEG and fNIRS recordings from 30 healthy adults (aged 21-29) performing a serial reaction time task that induces implicit learning. The fNIRS data are HbO/HbR concentration changes from two 24-channel probes, and the EEG data are 32-channel recordings cut to the task period. Participants are grouped by whether they achieved implicit learning, which supports classification and learning-detection models and studies of neurovascular coupling.",
+  "methods_description": "Participants answered colour-box questions on a three-button keypad within 3 s. Questions 1-3 followed explicit rules and question 4 followed a hidden rule, with up to 180 trials per session. fNIRS was recorded with a Hitachi ETG-7100 (10 Hz, 695/830 nm, 48 channels per probe pair) and EEG with a Nihon Kohden Neurofax EEG-1100 (1000 Hz, 32 EEG channels plus 5 MISC).",
   "license": "CC-BY-4.0",
   "dataset_type": "derivative",
   "authors": {
@@ -41,24 +41,22 @@
   },
   "keywords": [
     {
-      "term": "fNIRS"
+      "term": "EEG"
     },
     {
-      "term": "EEG"
+      "term": "fNIRS"
     },
     {
       "term": "implicit learning"
     },
     {
-      "term": "cognitive tasks"
+      "term": "serial reaction time task"
     },
     {
-      "term": "hemoglobin concentration"
+      "term": "neurovascular coupling"
     },
     {
-      "term": "Learning",
-      "subject_scheme": "MeSH",
-      "value_uri": "http://id.nlm.nih.gov/mesh/D007858"
+      "term": "hemodynamic response"
     }
   ],
   "related_identifiers": [
@@ -81,6 +79,11 @@
       "identifier": "https://nemar.org/dataset/nm000835",
       "identifier_type": "URL",
       "relation_type": "IsDescribedBy"
+    },
+    {
+      "identifier": "10.17632/tsfs9fhn5y.2",
+      "identifier_type": "DOI",
+      "relation_type": "IsDerivedFrom"
     }
   ],
   "funding_references": [
@@ -95,7 +98,7 @@
     "nirs"
   ],
   "sizes": [
-    "13.94 GB (432 files)"
+    "4.29 GB (78 files)"
   ],
   "formats": [
     ".edf",
@@ -109,5 +112,5 @@
     ".txt",
     ".yml"
   ],
-  "source_hash": "0968358ebb04bbdad9e7148aa3633529f89e8c1cbf7b3302850f61b80bf022c6"
+  "source_hash": "494479d1100994775bd1e42231d116424d56b2358bbb1ee4b0a2781a9cc77173"
 }
