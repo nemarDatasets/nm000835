@@ -2,8 +2,8 @@
   "version": "2.0",
   "pipeline_stage": "validated",
   "title": "Simultaneous EEG-fNIRS Data on Learning Capability via Implicit Learning Induced by Cognitive Tasks",
-  "description": "Simultaneous EEG and fNIRS recordings from 30 healthy adults (aged 21-29) performing a serial reaction time task designed to induce implicit learning. Participants are divided into those who achieved implicit learning and those who did not, as judged in post-experiment interviews, which supports classification and learning-detection modelling. The data allow study of neurovascular coupling and of the neural correlates of implicit learning. This BIDS derivative contains fNIRS haemoglobin concentration changes and task-period EEG.",
-  "methods_description": "Participants performed a serial reaction time task in which each trial had four questions, answered within 3 s on a three-button keypad. Questions 1-3 followed explicit rules and question 4 followed a hidden rule. fNIRS was recorded with a Hitachi ETG-7100 (96 channels, 10 Hz, 695 and 830 nm). EEG was recorded with a Nihon Kohden Neurofax EEG-1100 (32 EEG channels, 1000 Hz).",
+  "description": "Simultaneous EEG and fNIRS recordings from 30 healthy adults (aged 21-29) performing a serial reaction time task that induces implicit learning. The dataset pairs electrophysiological activity with hemodynamic responses (HbO/HbR) measured at shared scalp locations to study neurovascular coupling and learning capability. Participants are grouped by whether they achieved implicit learning, supporting classification and learning-detection model development. This BIDS derivative converts the Mendeley Data release to EEG (EDF) and fNIRS (SNIRF) formats.",
+  "methods_description": "fNIRS was recorded with a Hitachi ETG-7100 (two 24-channel probes, 10 Hz, 695 and 830 nm) and EEG with a Nihon Kamden Neurofax EEG-1100 (32 EEG channels plus 5 MISC, 1000 Hz). Participants performed a serial reaction time task in which each trial has four questions answered on a three-button keypad within 3 s. Questions 1-3 follow explicit rules and question 4 follows a hidden rule.",
   "license": "CC-BY-4.0",
   "dataset_type": "derivative",
   "authors": {
@@ -56,9 +56,9 @@
       "term": "neurovascular coupling"
     },
     {
-      "term": "Electroencephalography",
+      "term": "Learning",
       "subject_scheme": "MeSH",
-      "value_uri": "http://id.nlm.nih.gov/mesh/D004569"
+      "value_uri": "http://id.nlm.nih.gov/mesh/D007858"
     },
     {
       "term": "Spectroscopy, Near-Infrared",
@@ -119,5 +119,5 @@
     ".txt",
     ".yml"
   ],
-  "source_hash": "0796414c85786ae65a47e7bd7a1a34d84e40e338688004df84e7b4971aedb4b2"
+  "source_hash": "e9d0cab966cab5752ef0201da7343810730cc7065bafc9f4e67c6e9a5b8963fc"
 }
